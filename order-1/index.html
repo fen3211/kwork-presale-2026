@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Аурум Дом — Концепт издания бренд-платформы</title>
+  <meta name="description" content="Коллекционное горизонтальное издание бренд-платформы дома скупки и оценки драгоценных металлов «Аурум Дом». Концепт издания.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="edition-shell">
+  <a class="skip-link" href="#book-viewport">Перейти к содержанию издания</a>
+
+  <!-- Верхняя навигационная планка -->
+  <header class="topbar" aria-label="Навигация по изданию">
+    <div class="topbar__brand">
+      <button type="button" class="brand-home" data-goto="0" aria-label="Вернуться на обложку издания Аурум Дом">
+        <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="19" height="19" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M7.5 16.5L12 6.5L16.5 16.5" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M9.2 13.5H14.8" stroke="currentColor" stroke-width="1.2"/>
+        </svg>
+        <span class="brand-name">Аурум Дом</span>
+      </button>
+      <span class="brand-tag">Концепт издания</span>
+    </div>
+
+    <div class="topbar__actions">
+      <button
+        type="button"
+        class="chrome-btn"
+        id="btn-toc"
+        aria-expanded="false"
+        aria-controls="toc-drawer"
+      >
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M2.5 4H13.5M2.5 8H10.5M2.5 12H13.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="square"/>
+        </svg>
+        <span>Оглавление</span>
+      </button>
+      <button
+        type="button"
+        class="chrome-btn"
+        id="btn-overview"
+        aria-expanded="false"
+        aria-controls="overview-modal"
+      >
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <rect x="2" y="2.5" width="5" height="4.5" stroke="currentColor" stroke-width="1.25"/>
+          <rect x="9" y="2.5" width="5" height="4.5" stroke="currentColor" stroke-width="1.25"/>
+          <rect x="2" y="9" width="5" height="4.5" stroke="currentColor" stroke-width="1.25"/>
+          <rect x="9" y="9" width="5" height="4.5" stroke="currentColor" stroke-width="1.25"/>
+        </svg>
+        <span>Обзор разворотов</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Область горизонтальной книги -->
+  <main id="book-viewport" class="book-stage" tabindex="-1">
+    <div class="book-frame" id="book-frame" role="region" aria-label="Развороты бренд-платформы">
+
+      <!-- РАЗВОРОТ 01: ОБЛОЖКА (Тёмный изумруд) -->
+      <section class="spread spread--active" data-spread="0" data-theme="dark" aria-label="Разворот 1: Обложка Аурум Дом">
+        <div class="page page--left page--cover-flyleaf">
+          <div class="page-head">
+            <span class="folio">Выпуск I · 2026</span>
+            <span class="folio">Концепт издания</span>
+          </div>
+
+          <div class="flyleaf-body">
+            <p class="editorial-lead">
+              Редакционный свод визуальных, пространственных и речевых стандартов дома приёма и экспертизы драгоценных металлов.
+            </p>
+            <p class="body-copy body-copy--muted">
+              Издание фиксирует отказ от витринного шума и ломбардной эстетики в пользу сдержанной финансовой архитектуры.
+            </p>
+
+            <nav class="flyleaf-toc" aria-label="Содержание разворотов">
+              <div class="flyleaf-toc__head">Содержание</div>
+              <ol class="flyleaf-toc__list">
+                <li>
+                  <button type="button" class="flyleaf-toc__item" data-goto="0">
+                    <span class="num">01</span>
+                    <span class="label">Обложка и выходные данные</span>
+                    <span class="tone">Изумруд</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="flyleaf-toc__item" data-goto="1">
+                    <span class="num">02</span>
+                    <span class="label">Манифест и философия</span>
+                    <span class="tone">Бумага</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="flyleaf-toc__item" data-goto="2">
+                    <span class="num">03</span>
+                    <span class="label">Палитра и фактуры</span>
+                    <span class="tone">Изумруд</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="flyleaf-toc__item" data-goto="3">
+                    <span class="num">04</span>
+                    <span class="label">Типографическая система</span>
+                    <span class="tone">Бумага</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="flyleaf-toc__item" data-goto="4">
+                    <span class="num">05</span>
+                    <span class="label">Архитектура пространства приёма</span>
+                    <span class="tone">Изумруд</span>
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="flyleaf-toc__item" data-goto="5">
+                    <span class="num">06</span>
+                    <span class="label">Стандарты оценки и коммуникации</span>
+                    <span class="tone">Бумага</span>
+                  </button>
+                </li>
+              </ol>
+            </nav>
+          </div>
+
+          <div class="page-foot">
+            <span>Стр. 01</span>
+            <span>Аурум Дом · Бренд-платформа</span>
+          </div>
+        </div>
+
+        <div class="spine" aria-hidden="true"></div>
+
+        <div class="page page--right page--cover-hero">
+          <div class="cover-frame">
+            <div class="cover-emblem" aria-hidden="true">
+              <svg class="emblem-svg" viewBox="0 0 280 280" fill="none">
+                <rect x="14" y="14" width="252" height="252" stroke="#C9A96E" stroke-opacity="0.35" stroke-width="0.9"/>
+                <rect x="26" y="26" width="228" height="228" stroke="#C9A96E" stroke-opacity="0.2" stroke-width="0.75"/>
+                <circle cx="140" cy="140" r="96" stroke="#C9A96E" stroke-opacity="0.5" stroke-width="0.9"/>
+                <circle cx="140" cy="140" r="78" stroke="#E2C996" stroke-opacity="0.25" stroke-width="0.75" stroke-dasharray="3 5"/>
+                <!-- Весы-коромысло и пробирная рамка -->
+                <path d="M140 54V212" stroke="#E2C996" stroke-width="1"/>
+                <path d="M78 108H202" stroke="#E2C996" stroke-width="1.1"/>
+                <path d="M78 108L62 152H94L78 108Z" stroke="#C9A96E" stroke-width="1"/>
+                <path d="M202 108L186 152H218L202 108Z" stroke="#C9A96E" stroke-width="1"/>
+                <path d="M62 152C62 162 94 162 94 152" stroke="#E2C996" stroke-width="1"/>
+                <path d="M186 152C186 162 218 162 218 152" stroke="#E2C996" stroke-width="1"/>
+                <polygon points="140,78 152,96 140,114 128,96" stroke="#E2C996" stroke-width="1"/>
+                <rect x="112" y="204" width="56" height="16" stroke="#C9A96E" stroke-width="0.9"/>
+                <text x="140" y="215" text-anchor="middle" fill="#E2C996" font-family="Manrope, sans-serif" font-size="8.5" letter-spacing="2.2">AU 999.9</text>
+              </svg>
+            </div>
+
+            <div class="cover-title-block">
+              <h1 class="display-title">Аурум Дом</h1>
+              <p class="cover-subtitle">
+                <em>Концепт издания</em> · Бренд-платформа частного дома оценки и выкупа золота и серебра
+              </p>
+              <div class="cover-actions">
+                <button type="button" class="btn-primary-gold" id="btn-open-edition">
+                  <span>Открыть издание</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="square"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-foot page-foot--right">
+            <span>Концепт издания</span>
+            <span>Стр. 02</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- РАЗВОРОТ 02: МАНИФЕСТ И ФИЛОСОФИЯ (Светлый #F6F3EC) -->
+      <section class="spread" data-spread="1" data-theme="light" aria-label="Разворот 2: Манифест и философия" hidden>
+        <div class="page page--left">
+          <div class="page-head">
+            <span class="folio">Раздел 01 · Позиционирование</span>
+            <span class="folio">Философия</span>
+          </div>
+
+          <div class="spread-body">
+            <h2 class="h1-editorial">Тихая финансовая гавань</h2>
+            <blockquote class="editorial-quote">
+              «Ценность металла не нуждается в громких вывесках. Доверие возникает там, где процесс оценки равен банковской процедуре по точности и тишине».
+            </blockquote>
+
+            <div class="editorial-columns">
+              <p class="body-copy">
+                «Аурум Дом» строится как камерный финансовый институт, работающий с частными капиталами, слитками, инвестиционными монетами и антикварным золотом и серебром. Мы сознательно уводим бренд из категории уличных точек скупки.
+              </p>
+              <p class="body-copy">
+                Никаких перегруженных витрин, кричащих ценников и давления на скорость сделки. Пространство, язык общения и цифровая среда выстраивают спокойную уверенность: владелец металла заранее понимает методику расчёта и остаётся участником экспертизы от первого взвешивания до подписания акта.
+              </p>
+            </div>
+
+            <div class="hairline-list">
+              <div class="hairline-row">
+                <span class="hairline-row__key">Отказ от ломбардных кодов</span>
+                <span class="hairline-row__val">Вместо броских плакатов: бумага, дерево и закрытая переговорная</span>
+              </div>
+              <div class="hairline-row">
+                <span class="hairline-row__key">Отказ от каталога украшений</span>
+                <span class="hairline-row__val">Мы оцениваем металл и пробу, а не продаём ювелирный глянец</span>
+              </div>
+              <div class="hairline-row">
+                <span class="hairline-row__key">Прямая формула цены</span>
+                <span class="hairline-row__val">Расчёт привязан к текущей биржевой котировке без скрытых поправок</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-foot">
+            <span>Стр. 03</span>
+            <span>Манифест и философия</span>
+          </div>
+        </div>
+
+        <div class="spine" aria-hidden="true"></div>
+
+        <div class="page page--right">
+          <div class="page-head">
+            <span class="folio">Схема ценностей</span>
+            <span class="folio">Четыре опоры дома</span>
+          </div>
+
+          <div class="spread-body spread-body--diagram">
+            <div class="diagram-wrap">
+              <svg class="values-svg" viewBox="0 0 420 260" fill="none" role="img" aria-label="Схема четырёх ценностей Аурум Дома">
+                <line x1="210" y1="24" x2="210" y2="236" stroke="#1A1D1B" stroke-opacity="0.16" stroke-width="1"/>
+                <line x1="40" y1="130" x2="380" y2="130" stroke="#1A1D1B" stroke-opacity="0.16" stroke-width="1"/>
+                <polygon points="210,44 336,130 210,216 84,130" stroke="#9B7B42" stroke-width="1.15" fill="#C9A96E" fill-opacity="0.08"/>
+                <circle cx="210" cy="130" r="34" fill="#F6F3EC" stroke="#1A1D1B" stroke-opacity="0.28" stroke-width="1"/>
+                <text x="210" y="127" text-anchor="middle" fill="#1A1D1B" font-family="Cormorant Garamond, serif" font-size="14" font-style="italic">Равновесие</text>
+                <text x="210" y="143" text-anchor="middle" fill="#545955" font-family="Manrope, sans-serif" font-size="9" letter-spacing="1.2">СТАНДАРТ</text>
+
+                <!-- Узлы схемы -->
+                <g class="diagram-node" data-value-id="silence">
+                  <circle cx="210" cy="44" r="6" fill="#0D261E"/>
+                  <text x="210" y="24" text-anchor="middle" fill="#1A1D1B" font-family="Manrope, sans-serif" font-size="11.5" font-weight="600">Тишина</text>
+                </g>
+                <g class="diagram-node" data-value-id="precision">
+                  <circle cx="336" cy="130" r="6" fill="#0D261E"/>
+                  <text x="348" y="126" text-anchor="start" fill="#1A1D1B" font-family="Manrope, sans-serif" font-size="11.5" font-weight="600">Точность</text>
+                </g>
+                <g class="diagram-node" data-value-id="clarity">
+                  <circle cx="210" cy="216" r="6" fill="#0D261E"/>
+                  <text x="210" y="244" text-anchor="middle" fill="#1A1D1B" font-family="Manrope, sans-serif" font-size="11.5" font-weight="600">Прозрачность</text>
+                </g>
+                <g class="diagram-node" data-value-id="privacy">
+                  <circle cx="84" cy="130" r="6" fill="#0D261E"/>
+                  <text x="72" y="126" text-anchor="end" fill="#1A1D1B" font-family="Manrope, sans-serif" font-size="11.5" font-weight="600">Приватность</text>
+                </g>
+              </svg>
+
+              <div class="value-pills" role="tablist" aria-label="Выбор опоры ценностей">
+                <button type="button" class="pill-btn is-active" role="tab" aria-selected="true" data-value-tab="silence">Тишина</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-value-tab="precision">Точность</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-value-tab="clarity">Прозрачность</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-value-tab="privacy">Приватность</button>
+              </div>
+
+              <div class="value-detail" id="value-detail" aria-live="polite">
+                <h3 class="value-detail__title">Тишина без витринного шума</h3>
+                <p class="value-detail__text">
+                  Отсутствие рекламных баннеров, очередей и навязанной спешки. Гость принимает решение в спокойной обстановке закрытого кабинета.
+                </p>
+              </div>
+            </div>
+
+            <div class="contrast-table" aria-label="Сравнение подхода">
+              <div class="contrast-table__row contrast-table__row--head">
+                <span>Уличный формат</span>
+                <span>Аурум Дом</span>
+              </div>
+              <div class="contrast-table__row">
+                <span>Оценка «на глаз» за закрытым стеклом</span>
+                <span>Спектрометр и весы I класса перед клиентом</span>
+              </div>
+              <div class="contrast-table__row">
+                <span>Агрессивные скидки и торг</span>
+                <span>Единая формула по курсу и официальный акт</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-foot page-foot--right">
+            <span>Ценности и принципы</span>
+            <span>Стр. 04</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- РАЗВОРОТ 03: ПАЛИТРА И ФАКТУРЫ (Тёмный изумруд + стекло) -->
+      <section class="spread spread--grid-bg" data-spread="2" data-theme="dark" aria-label="Разворот 3: Палитра и фактуры" hidden>
+        <!-- Тонкая SVG-сетка фона для демонстрации стеклянных плашек -->
+        <svg class="spread-svg-grid" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <pattern id="aurum-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+              <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#C9A96E" stroke-width="0.6" stroke-opacity="0.14"/>
+            </pattern>
+          </defs>
+          <rect width="1200" height="760" fill="url(#aurum-grid)"/>
+          <circle cx="920" cy="360" r="240" fill="none" stroke="#E2C996" stroke-opacity="0.12" stroke-width="0.9"/>
+          <circle cx="920" cy="360" r="170" fill="none" stroke="#C9A96E" stroke-opacity="0.1" stroke-width="0.7" stroke-dasharray="4 6"/>
+          <line x1="120" y1="540" x2="1080" y2="200" stroke="#C9A96E" stroke-opacity="0.11" stroke-width="0.75"/>
+        </svg>
+
+        <div class="page page--left">
+          <div class="page-head">
+            <span class="folio">Раздел 02 · Цвет и поверхность</span>
+            <span class="folio">Визуальный код</span>
+          </div>
+
+          <div class="spread-body">
+            <h2 class="h1-editorial">Палитра и фактуры</h2>
+            <p class="body-copy">
+              Хроматическая система строится вокруг глубокого суконного изумруда, тёплой хлопковой бумаги и приглушённого матового золота. Оттенки выверены так, чтобы золото звучало как клеймо на документе, а не как ювелирная реклама.
+            </p>
+
+            <div class="glass-panel">
+              <div class="glass-panel__head">
+                <span class="glass-panel__title">Пропорция поверхностей 60 / 30 / 10</span>
+                <span class="glass-panel__meta">Стеклянная плашка</span>
+              </div>
+              <div class="ratio-bar" aria-hidden="true">
+                <span class="ratio-bar__seg ratio-bar__seg--emerald" style="width: 44%"></span>
+                <span class="ratio-bar__seg ratio-bar__seg--paper" style="width: 36%"></span>
+                <span class="ratio-bar__seg ratio-bar__seg--malachite" style="width: 12%"></span>
+                <span class="ratio-bar__seg ratio-bar__seg--gold" style="width: 8%"></span>
+              </div>
+              <p class="body-copy body-copy--small">
+                Основные плоскости занимают Изумруд (#0D261E) и Бумага (#F6F3EC), Глубокий малахит (#133429) задаёт глубину карточек, а Античное золото (#C9A96E) используется строго для деликатных линий, рамок и ключевых акцентов.
+              </p>
+            </div>
+
+            <div class="glass-cards-pair">
+              <div class="glass-panel glass-panel--compact">
+                <h3 class="glass-panel__title">Матовое стекло</h3>
+                <p class="body-copy body-copy--small">
+                  Полупрозрачные плашки с размытием фона 14px и тонкой кромкой 1px отсылают к сатинированным перегородкам кассовой линии.
+                </p>
+              </div>
+              <div class="glass-panel glass-panel--compact">
+                <h3 class="glass-panel__title">Тиснение без глянца</h3>
+                <p class="body-copy body-copy--small">
+                  В полиграфии палитра переводится в безбликовую матовую фольгу оттенка шампань на хлопковом картоне плотностью от 350 г/м².
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-foot">
+            <span>Стр. 05</span>
+            <span>Палитра и фактуры</span>
+          </div>
+        </div>
+
+        <div class="spine" aria-hidden="true"></div>
+
+        <div class="page page--right">
+          <div class="page-head">
+            <span class="folio">Интерактивные свотчи</span>
+            <span class="folio">Нажмите для копирования HEX</span>
+          </div>
+
+          <div class="spread-body">
+            <div class="swatch-list" role="list" aria-label="Фирменные цвета Аурум Дом">
+              <button type="button" class="swatch-card" data-copy-hex="#0D261E" role="listitem">
+                <span class="swatch-card__chip" style="background-color: #0D261E;"></span>
+                <span class="swatch-card__info">
+                  <span class="swatch-card__name">Изумруд</span>
+                  <span class="swatch-card__role">Основной фон тёмных полос и переплёта</span>
+                </span>
+                <span class="swatch-card__code">#0D261E</span>
+                <span class="swatch-card__status" aria-hidden="true">Копировать</span>
+              </button>
+
+              <button type="button" class="swatch-card" data-copy-hex="#133429" role="listitem">
+                <span class="swatch-card__chip" style="background-color: #133429;"></span>
+                <span class="swatch-card__info">
+                  <span class="swatch-card__name">Глубокий малахит</span>
+                  <span class="swatch-card__role">Второй слой, панели навигации и карточек</span>
+                </span>
+                <span class="swatch-card__code">#133429</span>
+                <span class="swatch-card__status" aria-hidden="true">Копировать</span>
+              </button>
+
+              <button type="button" class="swatch-card" data-copy-hex="#F6F3EC" role="listitem">
+                <span class="swatch-card__chip swatch-card__chip--light" style="background-color: #F6F3EC;"></span>
+                <span class="swatch-card__info">
+                  <span class="swatch-card__name">Шёлк и бумага</span>
+                  <span class="swatch-card__role">Светлые развороты, бланки актов оценки</span>
+                </span>
+                <span class="swatch-card__code">#F6F3EC</span>
+                <span class="swatch-card__status" aria-hidden="true">Копировать</span>
+              </button>
+
+              <button type="button" class="swatch-card" data-copy-hex="#C9A96E" role="listitem">
+                <span class="swatch-card__chip" style="background-color: #C9A96E;"></span>
+                <span class="swatch-card__info">
+                  <span class="swatch-card__name">Античное золото</span>
+                  <span class="swatch-card__role">Hairline-разделители, монограммы, пробы</span>
+                </span>
+                <span class="swatch-card__code">#C9A96E</span>
+                <span class="swatch-card__status" aria-hidden="true">Копировать</span>
+              </button>
+
+              <button type="button" class="swatch-card" data-copy-hex="#1A1D1B" role="listitem">
+                <span class="swatch-card__chip" style="background-color: #1A1D1B;"></span>
+                <span class="swatch-card__info">
+                  <span class="swatch-card__name">Графит</span>
+                  <span class="swatch-card__role">Наборный текст и чертежи на светлом фоне</span>
+                </span>
+                <span class="swatch-card__code">#1A1D1B</span>
+                <span class="swatch-card__status" aria-hidden="true">Копировать</span>
+              </button>
+            </div>
+            <div class="copy-toast" id="copy-toast" role="status" aria-live="polite"></div>
+          </div>
+
+          <div class="page-foot page-foot--right">
+            <span>Цветовые константы</span>
+            <span>Стр. 06</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- РАЗВОРОТ 04: ТИПОГРАФИЧЕСКАЯ СИСТЕМА (Светлый #F6F3EC) -->
+      <section class="spread" data-spread="3" data-theme="light" aria-label="Разворот 4: Типографическая система" hidden>
+        <div class="page page--left">
+          <div class="page-head">
+            <span class="folio">Раздел 03 · Шрифтовая пара</span>
+            <span class="folio">Cormorant Garamond + Manrope</span>
+          </div>
+
+          <div class="spread-body">
+            <h2 class="h1-editorial">Типографическая система</h2>
+            <p class="body-copy">
+              Пара объединяет классическую редакционную антикву <strong>Cormorant Garamond</strong> для заголовков, курсивных акцентов и лидирующих чисел с нейтральным гротеском <strong>Manrope</strong> для деловых актов и интерфейса.
+            </p>
+
+            <div class="type-scale" role="list" aria-label="Шкала кеглей">
+              <button type="button" class="type-row is-active" data-type-sample="display" role="listitem">
+                <span class="type-row__meta">Display · 52 / 1.04</span>
+                <span class="type-row__preview type-row__preview--display">Золото 999,9</span>
+              </button>
+              <button type="button" class="type-row" data-type-sample="h1" role="listitem">
+                <span class="type-row__meta">H1 · 32 / 1.15</span>
+                <span class="type-row__preview type-row__preview--h1">Оценка при владельце</span>
+              </button>
+              <button type="button" class="type-row" data-type-sample="h2" role="listitem">
+                <span class="type-row__meta">H2 · 22 / 1.25</span>
+                <span class="type-row__preview type-row__preview--h2">Протокол спектрального анализа</span>
+              </button>
+              <button type="button" class="type-row" data-type-sample="body" role="listitem">
+                <span class="type-row__meta">Body · 15 / 1.55</span>
+                <span class="type-row__preview type-row__preview--body">Взвешивание выполняется на поверенных весах первого класса.</span>
+              </button>
+              <button type="button" class="type-row" data-type-sample="caption" role="listitem">
+                <span class="type-row__meta">Caption · 12 / 1.40</span>
+                <span class="type-row__preview type-row__preview--caption">Акт № 0418 · котировка зафиксирована на 14:20 МСК</span>
+              </button>
+            </div>
+
+            <div class="type-inspector" id="type-inspector" aria-live="polite">
+              <span><strong>Display:</strong> Cormorant Garamond, начертание 500, кегль 52 px, трекинг -0.02em. Применяется на обложках и в ключевых титулах.</span>
+            </div>
+          </div>
+
+          <div class="page-foot">
+            <span>Стр. 07</span>
+            <span>Типографика</span>
+          </div>
+        </div>
+
+        <div class="spine" aria-hidden="true"></div>
+
+        <div class="page page--right">
+          <div class="page-head">
+            <span class="folio">Табличные цифры · tabular-nums</span>
+            <span class="folio">Набор документов</span>
+          </div>
+
+          <div class="spread-body">
+            <div class="ledger-header">
+              <div>
+                <h3 class="ledger-title">Образец акта оценки и котировок</h3>
+                <p class="body-copy body-copy--small">
+                  Моноширинные цифры в Manrope исключают горизонтальное смещение разрядов в таблицах веса и выплат.
+                </p>
+              </div>
+              <button type="button" class="toggle-tabular" id="btn-toggle-tabular" aria-pressed="false">
+                Подсветить сетку цифр
+              </button>
+            </div>
+
+            <div class="ledger-sheet" id="ledger-sheet">
+              <div class="ledger-sheet__top">
+                <span>АУРУМ ДОМ · ПРОТОКОЛ № 2026/084</span>
+                <span class="tabular-num">14:20 МСК</span>
+              </div>
+
+              <table class="ledger-table">
+                <thead>
+                  <tr>
+                    <th>Металл и проба</th>
+                    <th class="num-col">Масса, г</th>
+                    <th class="num-col">Курс, ₽/г</th>
+                    <th class="num-col">К выплате, ₽</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Золото Au 999,9 (слиток)</td>
+                    <td class="num-col tabular-num">31,10</td>
+                    <td class="num-col tabular-num">7 840</td>
+                    <td class="num-col tabular-num">243 824</td>
+                  </tr>
+                  <tr>
+                    <td>Золото Au 750</td>
+                    <td class="num-col tabular-num">18,45</td>
+                    <td class="num-col tabular-num">5 880</td>
+                    <td class="num-col tabular-num">108 486</td>
+                  </tr>
+                  <tr>
+                    <td>Золото Au 585</td>
+                    <td class="num-col tabular-num">42,80</td>
+                    <td class="num-col tabular-num">4 586</td>
+                    <td class="num-col tabular-num">196 281</td>
+                  </tr>
+                  <tr>
+                    <td>Серебро Ag 999 (слиток)</td>
+                    <td class="num-col tabular-num">250,00</td>
+                    <td class="num-col tabular-num">96</td>
+                    <td class="num-col tabular-num">24 000</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td>Итого по акту экспертизы</td>
+                    <td class="num-col tabular-num">342,35</td>
+                    <td class="num-col tabular-num">—</td>
+                    <td class="num-col tabular-num">572 591</td>
+                  </tr>
+                </tfoot>
+              </table>
+
+              <div class="ledger-sheet__figures">
+                <div class="figure-callout">
+                  <span class="figure-callout__label">Ведущая цифра в Cormorant Garamond</span>
+                  <span class="figure-callout__val">999,9</span>
+                </div>
+                <div class="figure-callout">
+                  <span class="figure-callout__label">Точность весов</span>
+                  <span class="figure-callout__val figure-callout__val--mono tabular-num">± 0,01 г</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-foot page-foot--right">
+            <span>Котировки и бланки</span>
+            <span>Стр. 08</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- РАЗВОРОТ 05: АРХИТЕКТУРА ПРОСТРАНСТВА ПРИЁМА (Тёмный изумруд) -->
+      <section class="spread" data-spread="4" data-theme="dark" aria-label="Разворот 5: Архитектура пространства приёма" hidden>
+        <div class="page page--left">
+          <div class="page-head">
+            <span class="folio">Раздел 04 · Пространство</span>
+            <span class="folio">План переговорной</span>
+          </div>
+
+          <div class="spread-body">
+            <h2 class="h1-editorial">Архитектура пространства приёма</h2>
+
+            <div class="blueprint-box">
+              <svg class="blueprint-svg" viewBox="0 0 460 250" fill="none" role="img" aria-label="Архитектурный план переговорной Аурум Дома">
+                <!-- Внешний контур и масштабная сетка -->
+                <rect x="20" y="20" width="420" height="210" stroke="#C9A96E" stroke-opacity="0.45" stroke-width="1.1"/>
+                <line x1="150" y1="20" x2="150" y2="230" stroke="#C9A96E" stroke-opacity="0.3" stroke-width="0.9" stroke-dasharray="4 4"/>
+                <line x1="330" y1="20" x2="330" y2="230" stroke="#C9A96E" stroke-opacity="0.35" stroke-width="1"/>
+
+                <!-- Зона 1: Приветствие -->
+                <g class="plan-zone is-active" data-zone="welcome" tabindex="0" role="button" aria-label="Зона 1: Приветствие и акустический шлюз">
+                  <rect x="24" y="24" width="122" height="202" fill="#C9A96E" fill-opacity="0.1"/>
+                  <path d="M24 125H44" stroke="#E2C996" stroke-width="1.5"/>
+                  <circle cx="85" cy="96" r="18" stroke="#E2C996" stroke-width="1"/>
+                  <rect x="66" y="146" width="38" height="16" stroke="#C9A96E" stroke-width="0.9"/>
+                  <text x="85" y="48" text-anchor="middle" fill="#E2C996" font-family="Manrope, sans-serif" font-size="9" letter-spacing="1.2">01 · ПРИВЕТСТВИЕ</text>
+                </g>
+
+                <!-- Зона 2: Приватная комната оценки -->
+                <g class="plan-zone" data-zone="appraisal" tabindex="0" role="button" aria-label="Зона 2: Приватная переговорная оценки">
+                  <rect x="154" y="24" width="172" height="202" fill="#C9A96E" fill-opacity="0.04"/>
+                  <!-- Стол экспертизы -->
+                  <rect x="192" y="88" width="96" height="58" stroke="#E2C996" stroke-width="1.15"/>
+                  <!-- Два кресла напротив друг друга -->
+                  <rect x="218" y="68" width="44" height="12" stroke="#C9A96E" stroke-width="0.9"/>
+                  <rect x="218" y="154" width="44" height="12" stroke="#C9A96E" stroke-width="0.9"/>
+                  <!-- Подсветка 3000K над столом -->
+                  <circle cx="240" cy="117" r="22" stroke="#E2C996" stroke-opacity="0.55" stroke-width="0.8" stroke-dasharray="2 3"/>
+                  <text x="240" y="48" text-anchor="middle" fill="#E2C996" font-family="Manrope, sans-serif" font-size="9" letter-spacing="1.2">02 · ОЦЕНКА</text>
+                </g>
+
+                <!-- Зона 3: Сейфовая линия -->
+                <g class="plan-zone" data-zone="vault" tabindex="0" role="button" aria-label="Зона 3: Сейфовая линия и касса">
+                  <rect x="334" y="24" width="102" height="202" fill="#C9A96E" fill-opacity="0.04"/>
+                  <rect x="352" y="60" width="66" height="130" stroke="#C9A96E" stroke-width="1"/>
+                  <line x1="352" y1="125" x2="418" y2="125" stroke="#C9A96E" stroke-opacity="0.4" stroke-width="0.8"/>
+                  <circle cx="385" cy="92" r="10" stroke="#E2C996" stroke-width="0.9"/>
+                  <text x="385" y="48" text-anchor="middle" fill="#E2C996" font-family="Manrope, sans-serif" font-size="9" letter-spacing="1.2">03 · СЕЙФ</text>
+                </g>
+
+                <!-- Зона 4: Линия освещения 3000K -->
+                <g class="plan-zone" data-zone="light" tabindex="0" role="button" aria-label="Зона 4: Сценарное освещение 3000K">
+                  <line x1="56" y1="205" x2="404" y2="205" stroke="#E2C996" stroke-width="1.2"/>
+                  <circle cx="85" cy="205" r="4" fill="#E2C996"/>
+                  <circle cx="240" cy="205" r="4" fill="#E2C996"/>
+                  <circle cx="385" cy="205" r="4" fill="#E2C996"/>
+                  <text x="240" y="221" text-anchor="middle" fill="#E2C996" font-family="Manrope, sans-serif" font-size="8.5" letter-spacing="1.3">04 · СВЕТ 3000K · CRI 98+</text>
+                </g>
+              </svg>
+
+              <div class="zone-tabs" role="tablist" aria-label="Зоны переговорной">
+                <button type="button" class="zone-btn is-active" data-zone-btn="welcome">01 Приветствие</button>
+                <button type="button" class="zone-btn" data-zone-btn="appraisal">02 Зал оценки</button>
+                <button type="button" class="zone-btn" data-zone-btn="vault">03 Сейфовая линия</button>
+                <button type="button" class="zone-btn" data-zone-btn="light">04 Свет 3000K</button>
+              </div>
+
+              <div class="glass-panel glass-panel--compact" id="zone-info" aria-live="polite">
+                <div class="glass-panel__head">
+                  <span class="glass-panel__title">01 · Зона приветствия и акустический шлюз</span>
+                  <span class="glass-panel__meta">12 м² · Приватный вход</span>
+                </div>
+                <p class="body-copy body-copy--small">
+                  Тамбур с двойным матовым остеклением отсекает уличный шум и исключает пересечение гостей по записи.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-foot">
+            <span>Стр. 09</span>
+            <span>Архитектура пространства</span>
+          </div>
+        </div>
+
+        <div class="spine" aria-hidden="true"></div>
+
+        <div class="page page--right">
+          <div class="page-head">
+            <span class="folio">Тактильные материалы</span>
+            <span class="folio">Спецификация отделки</span>
+          </div>
+
+          <div class="spread-body">
+            <p class="body-copy">
+              Каждый материал в зале приёма работает на ощущение спокойствия и веса: никаких холодных пластиковых панелей и ярких отражающих витрин.
+            </p>
+
+            <div class="materials-grid">
+              <article class="material-card">
+                <svg class="material-swatch" viewBox="0 0 80 48" aria-hidden="true">
+                  <rect width="80" height="48" fill="#2A1F18"/>
+                  <path d="M0 10C22 7 58 14 80 9M0 24C26 21 54 27 80 23M0 38C20 35 60 41 80 37" stroke="#5A4333" stroke-width="1" fill="none"/>
+                </svg>
+                <div class="material-card__body">
+                  <h3 class="material-card__title">Шпон американского ореха</h3>
+                  <p class="material-card__text">Стеновые панели и столешницы переговорных с матовым масляным покрытием для естественного звукопоглощения.</p>
+                </div>
+              </article>
+
+              <article class="material-card">
+                <svg class="material-swatch" viewBox="0 0 80 48" aria-hidden="true">
+                  <rect width="80" height="48" fill="#252927"/>
+                  <path d="M8 14L34 11L68 18M14 34L48 31L74 36" stroke="#474E4A" stroke-width="0.9" fill="none"/>
+                </svg>
+                <div class="material-card__body">
+                  <h3 class="material-card__title">Шлифованный сланец</h3>
+                  <p class="material-card__text">Монолитное основание под аналитические весы, гасящее микровибрации пола при измерении до 0,01 г.</p>
+                </div>
+              </article>
+
+              <article class="material-card">
+                <svg class="material-swatch" viewBox="0 0 80 48" aria-hidden="true">
+                  <rect width="80" height="48" fill="#8C7346"/>
+                  <line x1="0" y1="12" x2="80" y2="12" stroke="#B69861" stroke-opacity="0.45" stroke-width="0.8"/>
+                  <line x1="0" y1="26" x2="80" y2="26" stroke="#6E5831" stroke-opacity="0.55" stroke-width="0.8"/>
+                  <line x1="0" y1="38" x2="80" y2="38" stroke="#B69861" stroke-opacity="0.4" stroke-width="0.8"/>
+                </svg>
+                <div class="material-card__body">
+                  <h3 class="material-card__title">Матовая латунь</h3>
+                  <p class="material-card__text">Тонкие кромки мебели, ручки сейфового контура и таблички зон без зеркальной полировки.</p>
+                </div>
+              </article>
+
+              <article class="material-card">
+                <svg class="material-swatch" viewBox="0 0 80 48" aria-hidden="true">
+                  <rect width="80" height="48" fill="#1C3A30"/>
+                  <rect x="6" y="6" width="68" height="36" fill="#F6F3EC" fill-opacity="0.14" stroke="#E2C996" stroke-opacity="0.35" stroke-width="0.8"/>
+                </svg>
+                <div class="material-card__body">
+                  <h3 class="material-card__title">Сатинированное стекло</h3>
+                  <p class="material-card__text">Перегородки переговорной с контролируемой прозрачностью, сохраняющие естественный свет и полную приватность.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="page-foot page-foot--right">
+            <span>Материалы и свет</span>
+            <span>Стр. 10</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- РАЗВОРОТ 06: СТАНДАРТЫ ОЦЕНКИ И КОММУНИКАЦИИ (Светлый #F6F3EC) -->
+      <section class="spread" data-spread="5" data-theme="light" aria-label="Разворот 6: Стандарты оценки и коммуникации" hidden>
+        <div class="page page--left">
+          <div class="page-head">
+            <span class="folio">Раздел 05 · Тональность</span>
+            <span class="folio">Голос бренда</span>
+          </div>
+
+          <div class="spread-body">
+            <h2 class="h1-editorial">Стандарты оценки и коммуникации</h2>
+            <p class="body-copy">
+              Аурум Дом говорит спокойно, точно и без нажима. В речи экспертов нет срочных акций, оценочных прилагательных и искусственного торга.
+            </p>
+
+            <div class="tone-pairs" aria-label="Примеры формулировок">
+              <div class="tone-pair tone-pair--head">
+                <span>Как не говорим</span>
+                <span>Как говорим в Аурум Доме</span>
+              </div>
+              <div class="tone-pair">
+                <span class="tone-pair__no">«Только сегодня выкупаем золото по максимальной цене!»</span>
+                <span class="tone-pair__yes">«Фиксируем расчёт по текущей биржевой котировке на время визита.»</span>
+              </div>
+              <div class="tone-pair">
+                <span class="tone-pair__no">«Точную пробу назовём после надпила и кислотной проверки.»</span>
+                <span class="tone-pair__yes">«Определяем состав сплава бесконтактным анализатором без следов на металле.»</span>
+              </div>
+              <div class="tone-pair">
+                <span class="tone-pair__no">«Деньги сразу на руки, оформление за минуту без лишних бумаг.»</span>
+                <span class="tone-pair__yes">«Составляем официальный акт экспертизы и проводим выплату удобным вам способом.»</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-foot">
+            <span>Стр. 11</span>
+            <span>Редакционная политика</span>
+          </div>
+        </div>
+
+        <div class="spine" aria-hidden="true"></div>
+
+        <div class="page page--right">
+          <div class="page-head">
+            <span class="folio">Регламент экспертизы</span>
+            <span class="folio">Колофон</span>
+          </div>
+
+          <div class="spread-body spread-body--colophon">
+            <div class="protocol-list">
+              <div class="protocol-step">
+                <span class="protocol-step__num">01</span>
+                <div>
+                  <h3 class="protocol-step__title">Открытая экспертиза при клиенте</h3>
+                  <p class="body-copy body-copy--small">
+                    Слитки, монеты и изделия не покидают переговорный стол. Гость видит каждый замер от снятия пломбы до итога в акте.
+                  </p>
+                </div>
+              </div>
+              <div class="protocol-step">
+                <span class="protocol-step__num">02</span>
+                <div>
+                  <h3 class="protocol-step__title">Сертифицированные весы I класса</h3>
+                  <p class="body-copy body-copy--small">
+                    Поверенное оборудование с ценой деления 0,01 г и вторым дублирующим дисплеем на стороне владельца.
+                  </p>
+                </div>
+              </div>
+              <div class="protocol-step">
+                <span class="protocol-step__num">03</span>
+                <div>
+                  <h3 class="protocol-step__title">Рентгенофлуоресцентный спектральный анализ</h3>
+                  <p class="body-copy body-copy--small">
+                    Неразрушающий метод за 30 секунд показывает процентное содержание золота, серебра и сопутствующих металлов в сплаве.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <footer class="colophon-box">
+              <div class="colophon-box__top">
+                <span class="colophon-title">Аурум Дом · Концепт издания</span>
+                <span class="colophon-meta">Выпуск I · 2026</span>
+              </div>
+              <p class="body-copy body-copy--small">
+                Демонстрационная редакция бренд-платформы, показывающая ритм светлых и тёмных разворотов, типографическую шкалу и интерактивную подачу стандартов.
+              </p>
+              <div class="colophon-actions">
+                <button type="button" class="btn-outline-dark" data-goto="0">Вернуться к обложке</button>
+                <button type="button" class="btn-text-dark" id="btn-overview-end">Открыть обзор разворотов</button>
+              </div>
+            </footer>
+          </div>
+
+          <div class="page-foot page-foot--right">
+            <span>Колофон концепта</span>
+            <span>Стр. 12</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Нижняя панель перелистывания и прогресса -->
+  <footer class="bottom-dock" aria-label="Управление страницами">
+    <button type="button" class="nav-arrow" id="btn-prev" aria-label="Предыдущий разворот">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M12.5 8H3.5M7 4.5L3.5 8L7 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="square"/>
+      </svg>
+      <span>Назад</span>
+    </button>
+
+    <div class="progress-cluster">
+      <span class="page-counter" id="page-counter" aria-live="polite">01 / 06</span>
+      <div class="progress-track" role="tablist" aria-label="Быстрый переход по разворотам">
+        <button type="button" class="progress-dot is-active" data-goto="0" aria-label="Разворот 1: Обложка" aria-selected="true"></button>
+        <button type="button" class="progress-dot" data-goto="1" aria-label="Разворот 2: Манифест и философия" aria-selected="false"></button>
+        <button type="button" class="progress-dot" data-goto="2" aria-label="Разворот 3: Палитра и фактуры" aria-selected="false"></button>
+        <button type="button" class="progress-dot" data-goto="3" aria-label="Разворот 4: Типографическая система" aria-selected="false"></button>
+        <button type="button" class="progress-dot" data-goto="4" aria-label="Разворот 5: Архитектура пространства" aria-selected="false"></button>
+        <button type="button" class="progress-dot" data-goto="5" aria-label="Разворот 6: Стандарты и колофон" aria-selected="false"></button>
+      </div>
+      <div class="progress-fill-bar" aria-hidden="true">
+        <span class="progress-fill-bar__inner" id="progress-bar-fill"></span>
+      </div>
+    </div>
+
+    <button type="button" class="nav-arrow nav-arrow--next" id="btn-next" aria-label="Следующий разворот">
+      <span>Вперёд</span>
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+        <path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="square"/>
+      </svg>
+    </button>
+  </footer>
+
+  <!-- Выдвижная панель оглавления -->
+  <div class="drawer-backdrop" id="toc-backdrop" hidden></div>
+  <aside class="toc-drawer" id="toc-drawer" aria-label="Оглавление издания" aria-hidden="true">
+    <div class="toc-drawer__head">
+      <div>
+        <span class="toc-drawer__title">Оглавление</span>
+        <span class="toc-drawer__sub">Аурум Дом · Концепт издания</span>
+      </div>
+      <button type="button" class="icon-close" id="btn-close-toc" aria-label="Закрыть оглавление">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M4.5 4.5L13.5 13.5M13.5 4.5L4.5 13.5" stroke="currentColor" stroke-width="1.3"/>
+        </svg>
+      </button>
+    </div>
+
+    <ol class="toc-drawer__list">
+      <li>
+        <button type="button" class="toc-link is-active" data-goto="0">
+          <span class="toc-link__num">01</span>
+          <span class="toc-link__body">
+            <span class="toc-link__title">Обложка и выходные данные</span>
+            <span class="toc-link__desc">Выпуск I, монограмма, структура издания</span>
+          </span>
+          <span class="toc-link__swatch toc-link__swatch--dark" title="Тёмный разворот"></span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="toc-link" data-goto="1">
+          <span class="toc-link__num">02</span>
+          <span class="toc-link__body">
+            <span class="toc-link__title">Манифест и философия</span>
+            <span class="toc-link__desc">Тихая финансовая гавань и 4 опоры дома</span>
+          </span>
+          <span class="toc-link__swatch toc-link__swatch--light" title="Светлый разворот"></span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="toc-link" data-goto="2">
+          <span class="toc-link__num">03</span>
+          <span class="toc-link__body">
+            <span class="toc-link__title">Палитра и фактуры</span>
+            <span class="toc-link__desc">Изумруд, золото, хлопковая бумага и стекло</span>
+          </span>
+          <span class="toc-link__swatch toc-link__swatch--dark" title="Тёмный разворот"></span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="toc-link" data-goto="3">
+          <span class="toc-link__num">04</span>
+          <span class="toc-link__body">
+            <span class="toc-link__title">Типографическая система</span>
+            <span class="toc-link__desc">Шкала кеглей и табличные цифры для актов</span>
+          </span>
+          <span class="toc-link__swatch toc-link__swatch--light" title="Светлый разворот"></span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="toc-link" data-goto="4">
+          <span class="toc-link__num">05</span>
+          <span class="toc-link__body">
+            <span class="toc-link__title">Архитектура пространства приёма</span>
+            <span class="toc-link__desc">План переговорной и тактильные материалы</span>
+          </span>
+          <span class="toc-link__swatch toc-link__swatch--dark" title="Тёмный разворот"></span>
+        </button>
+      </li>
+      <li>
+        <button type="button" class="toc-link" data-goto="5">
+          <span class="toc-link__num">06</span>
+          <span class="toc-link__body">
+            <span class="toc-link__title">Стандарты оценки и коммуникации</span>
+            <span class="toc-link__desc">Голос бренда, регламент экспертизы, колофон</span>
+          </span>
+          <span class="toc-link__swatch toc-link__swatch--light" title="Светлый разворот"></span>
+        </button>
+      </li>
+    </ol>
+
+    <div class="toc-drawer__foot">
+      <span>Навигация: стрелки клавиатуры &larr; &rarr; или клик по полосам</span>
+    </div>
+  </aside>
+
+  <!-- Панель обзора всех 6 разворотов -->
+  <div class="overview-overlay" id="overview-modal" role="dialog" aria-modal="true" aria-label="Обзор разворотов" hidden>
+    <div class="overview-overlay__inner">
+      <div class="overview-overlay__head">
+        <div>
+          <h2 class="overview-overlay__title">Обзор разворотов</h2>
+          <p class="overview-overlay__sub">Шесть полос издания с чередованием тёмного изумруда и светлой бумаги</p>
+        </div>
+        <button type="button" class="icon-close" id="btn-close-overview" aria-label="Закрыть обзор разворотов">
+          <svg width="20" height="20" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M4.5 4.5L13.5 13.5M13.5 4.5L4.5 13.5" stroke="currentColor" stroke-width="1.3"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="overview-grid">
+        <button type="button" class="overview-card overview-card--dark is-current" data-overview-goto="0">
+          <span class="overview-card__preview">
+            <span class="overview-mini-page">Аурум Дом</span>
+            <span class="overview-mini-spine"></span>
+            <span class="overview-mini-page overview-mini-page--emblem">AU 999.9</span>
+          </span>
+          <span class="overview-card__meta">
+            <span class="overview-card__num">01 / 06</span>
+            <span class="overview-card__name">Обложка издания</span>
+          </span>
+        </button>
+
+        <button type="button" class="overview-card overview-card--light" data-overview-goto="1">
+          <span class="overview-card__preview">
+            <span class="overview-mini-page">Манифест</span>
+            <span class="overview-mini-spine"></span>
+            <span class="overview-mini-page">4 опоры</span>
+          </span>
+          <span class="overview-card__meta">
+            <span class="overview-card__num">02 / 06</span>
+            <span class="overview-card__name">Манифест и философия</span>
+          </span>
+        </button>
+
+        <button type="button" class="overview-card overview-card--dark" data-overview-goto="2">
+          <span class="overview-card__preview">
+            <span class="overview-mini-page">Стекло и сетка</span>
+            <span class="overview-mini-spine"></span>
+            <span class="overview-mini-page">5 свотчей</span>
+          </span>
+          <span class="overview-card__meta">
+            <span class="overview-card__num">03 / 06</span>
+            <span class="overview-card__name">Палитра и фактуры</span>
+          </span>
+        </button>
+
+        <button type="button" class="overview-card overview-card--light" data-overview-goto="3">
+          <span class="overview-card__preview">
+            <span class="overview-mini-page">Шкала кеглей</span>
+            <span class="overview-mini-spine"></span>
+            <span class="overview-mini-page">Акт оценки</span>
+          </span>
+          <span class="overview-card__meta">
+            <span class="overview-card__num">04 / 06</span>
+            <span class="overview-card__name">Типографическая система</span>
+          </span>
+        </button>
+
+        <button type="button" class="overview-card overview-card--dark" data-overview-goto="4">
+          <span class="overview-card__preview">
+            <span class="overview-mini-page">План 3000K</span>
+            <span class="overview-mini-spine"></span>
+            <span class="overview-mini-page">Материалы</span>
+          </span>
+          <span class="overview-card__meta">
+            <span class="overview-card__num">05 / 06</span>
+            <span class="overview-card__name">Архитектура пространства</span>
+          </span>
+        </button>
+
+        <button type="button" class="overview-card overview-card--light" data-overview-goto="5">
+          <span class="overview-card__preview">
+            <span class="overview-mini-page">Голос бренда</span>
+            <span class="overview-mini-spine"></span>
+            <span class="overview-mini-page">Регламент</span>
+          </span>
+          <span class="overview-card__meta">
+            <span class="overview-card__num">06 / 06</span>
+            <span class="overview-card__name">Стандарты и колофон</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

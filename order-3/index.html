@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Империал Гранит — Архитектурный каталог натурального гранита</title>
+  <meta name="description" content="Натуральный гранит для архитектуры и благоустройства: плита мощения и облицовки, цельные и накладные ступени, брусчатка и дорожный бордюр.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Hidden SVG grain filters for organic mineral textures -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="granite-fine" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.26" numOctaves="5" seed="14" result="baseNoise" />
+        <feColorMatrix type="saturate" values="0" in="baseNoise" result="grayNoise" />
+        <feColorMatrix type="matrix" values="
+          1.7 0 0 0 -0.28
+          0 1.7 0 0 -0.28
+          0 0 1.7 0 -0.28
+          0 0 0 1 0" in="grayNoise" result="contrastNoise" />
+        <feTurbulence type="turbulence" baseFrequency="0.48" numOctaves="3" seed="42" result="speckNoise" />
+        <feColorMatrix type="saturate" values="0" in="speckNoise" result="graySpecks" />
+        <feColorMatrix type="matrix" values="
+          0 0 0 0 0.14
+          0 0 0 0 0.14
+          0 0 0 0 0.14
+          2.4 0 0 0 -0.98" in="graySpecks" result="darkSpecks" />
+        <feBlend mode="multiply" in="contrastNoise" in2="darkSpecks" />
+      </filter>
+      <filter id="granite-coarse" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.18" numOctaves="5" seed="27" result="baseNoise" />
+        <feColorMatrix type="saturate" values="0" in="baseNoise" result="grayNoise" />
+        <feColorMatrix type="matrix" values="
+          2.0 0 0 0 -0.42
+          0 2.0 0 0 -0.42
+          0 0 2.0 0 -0.42
+          0 0 0 1 0" in="grayNoise" result="contrastNoise" />
+        <feTurbulence type="turbulence" baseFrequency="0.34" numOctaves="4" seed="63" result="speckNoise" />
+        <feColorMatrix type="saturate" values="0" in="speckNoise" result="graySpecks" />
+        <feColorMatrix type="matrix" values="
+          0 0 0 0 0.12
+          0 0 0 0 0.13
+          0 0 0 0 0.15
+          2.6 0 0 0 -1.05" in="graySpecks" result="darkSpecks" />
+        <feBlend mode="multiply" in="contrastNoise" in2="darkSpecks" />
+      </filter>
+      <filter id="granite-crystal" x="0%" y="0%" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.14" numOctaves="4" seed="8" result="iridNoise" />
+        <feColorMatrix type="saturate" values="0" in="iridNoise" result="grayIrid" />
+        <feColorMatrix type="matrix" values="
+          0.16 0 0 0 0.06
+          0 0.34 0 0 0.10
+          0 0 0.78 0 0.22
+          2.1 0 0 0 -0.78" in="grayIrid" result="blueCrystals" />
+        <feTurbulence type="turbulence" baseFrequency="0.38" numOctaves="4" seed="19" result="darkNoise" />
+        <feColorMatrix type="saturate" values="0" in="darkNoise" result="grayDark" />
+        <feColorMatrix type="matrix" values="
+          0.32 0 0 0 0.05
+          0 0.34 0 0 0.06
+          0 0 0.38 0 0.08
+          0 0 0 0.92 0" in="grayDark" result="charcoal" />
+        <feBlend mode="screen" in="charcoal" in2="blueCrystals" />
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Империал Гранит — на главную">
+        <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="4" width="14" height="16" stroke="currentColor" stroke-width="1.5" />
+          <path d="M8 8H22V20H8" stroke="currentColor" stroke-width="1.5" />
+          <line x1="16" y1="4" x2="22" y2="8" stroke="currentColor" stroke-width="1.5" />
+        </svg>
+        <span class="brand-text">Империал Гранит</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog" class="nav-link">Каталог</a>
+        <a href="#stones" class="nav-link">Породы и месторождения</a>
+        <a href="#process" class="nav-link">Работа с проектом</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-estimate" id="openEstimateBtn" aria-haspopup="dialog" aria-controls="estimateDrawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="3" width="16" height="18" rx="1" />
+            <line x1="8" y1="8" x2="16" y2="8" />
+            <line x1="8" y1="12" x2="16" y2="12" />
+            <line x1="8" y1="16" x2="12" y2="16" />
+          </svg>
+          <span>Запрос расчёта</span>
+          <span class="estimate-count" id="estimateCount">0</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" hidden>
+    <div class="container mobile-nav-inner">
+      <a href="#catalog" class="mobile-nav-link">Каталог</a>
+      <a href="#stones" class="mobile-nav-link">Породы и месторождения</a>
+      <a href="#process" class="mobile-nav-link">Работа с проектом</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">Натуральный гранит для архитектуры и благоустройства</h1>
+          <p class="hero-lead">
+            Прямые поставки плит мощения, цельных и накладных ступеней, полнопиленой и колотой брусчатки, а также дорожного бордюра. Актуальные складские остатки и резка по чертежам объекта.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalog" class="btn btn-primary">Подобрать камень</a>
+            <button type="button" class="btn btn-secondary" id="heroCalcBtn">Запросить смету проекта</button>
+          </div>
+          <dl class="hero-facts">
+            <div class="hero-fact">
+              <dt>Ассортимент</dt>
+              <dd>Плита, ступени, брусчатка, бордюр</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Породы в наличии</dt>
+              <dd>5 карьеров: от Сувлика до Габбро</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Расчёт по площади</dt>
+              <dd>Мгновенный подсчёт м² и запаса на подрезку</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-specimen-panel" aria-label="Интерактивный образец пород гранита">
+          <div class="specimen-stage">
+            <div class="stone-surface stone-suvlik finish-thermo" id="heroSpecimen" role="img" aria-label="Визуальный образец фактуры гранита Сувлик">
+              <div class="stone-grain"></div>
+              <div class="stone-sheen"></div>
+              <div class="specimen-overlay-meta">
+                <span class="specimen-tag">Образец фактуры</span>
+                <span class="specimen-spec-badge" id="heroSpecimenDims">600 × 300 × 30 мм</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="specimen-details">
+            <div class="specimen-header">
+              <div>
+                <h2 class="specimen-name" id="heroSpecimenName">Сувлик</h2>
+                <p class="specimen-origin" id="heroSpecimenOrigin">Светло-серый гранит · Урал · 2 670 кг/м³</p>
+              </div>
+              <button type="button" class="btn-link-arrow" id="heroFilterStoneBtn">
+                <span>Позиции в каталоге</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="specimen-switcher" role="group" aria-label="Выбор породы для предпросмотра">
+              <button type="button" class="specimen-chip is-active" data-hero-stone="suvlik">
+                <span class="chip-swatch stone-suvlik"></span>
+                <span>Сувлик</span>
+              </button>
+              <button type="button" class="specimen-chip" data-hero-stone="anshun">
+                <span class="chip-swatch stone-anshun"></span>
+                <span>Ань Шунь</span>
+              </button>
+              <button type="button" class="specimen-chip" data-hero-stone="silver">
+                <span class="chip-swatch stone-silver"></span>
+                <span>Сильвер</span>
+              </button>
+              <button type="button" class="specimen-chip" data-hero-stone="gabbro">
+                <span class="chip-swatch stone-gabbro"></span>
+                <span>Габбро</span>
+              </button>
+              <button type="button" class="specimen-chip" data-hero-stone="labradorite">
+                <span class="chip-swatch stone-labradorite"></span>
+                <span>Лабрадорит</span>
+              </button>
+            </div>
+
+            <p class="specimen-disclaimer">
+              Представлены процедурные образцы минеральной структуры. Фотографии реальных слэбов и плитки со склада прикладываются к сметному расчёту.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-main">
+            <h2 class="section-title">Каталог гранита и изделий</h2>
+            <p class="section-subtitle">
+              Актуальные складские позиции. Выберите изделие для просмотра характеристик, переключения обработки и расчёта стоимости по площади.
+            </p>
+          </div>
+          <div class="catalog-counter-wrap">
+            <span class="catalog-counter" id="catalogCounter">Найдено позиций: 14</span>
+            <button type="button" class="btn-reset" id="resetFiltersBtn" hidden>Сбросить фильтры</button>
+          </div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filters-panel" aria-label="Фильтры каталога">
+          <!-- Category Tabs -->
+          <div class="filter-row filter-row-categories">
+            <div class="category-tabs" role="tablist" aria-label="Категории изделий" id="categoryTabs">
+              <button type="button" class="cat-tab is-active" role="tab" aria-selected="true" data-category="all">Все изделия</button>
+              <button type="button" class="cat-tab" role="tab" aria-selected="false" data-category="plate">Гранитная плита</button>
+              <button type="button" class="cat-tab" role="tab" aria-selected="false" data-category="steps">Гранитные ступени</button>
+              <button type="button" class="cat-tab" role="tab" aria-selected="false" data-category="pavers">Гранитная брусчатка</button>
+              <button type="button" class="cat-tab" role="tab" aria-selected="false" data-category="curb">Гранитный бордюр</button>
+            </div>
+
+            <div class="search-box">
+              <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <line x1="20" y1="20" x2="16" y2="16" />
+              </svg>
+              <input
+                type="search"
+                id="catalogSearch"
+                class="search-input"
+                placeholder="Поиск по названию, породе или 600×300"
+                aria-label="Поиск по каталогу"
+              >
+            </div>
+          </div>
+
+          <!-- Stone Swatches & Finishes -->
+          <div class="filter-row filter-row-attributes">
+            <div class="filter-group">
+              <span class="filter-label">Порода камня</span>
+              <div class="stone-swatches" id="stoneFilters" role="group" aria-label="Фильтр по породе">
+                <button type="button" class="swatch-btn is-active" data-stone="all">
+                  <span class="swatch-sample swatch-all"></span>
+                  <span class="swatch-label">Все породы</span>
+                </button>
+                <button type="button" class="swatch-btn" data-stone="suvlik">
+                  <span class="swatch-sample stone-suvlik"></span>
+                  <span class="swatch-label">Сувлик</span>
+                </button>
+                <button type="button" class="swatch-btn" data-stone="anshun">
+                  <span class="swatch-sample stone-anshun"></span>
+                  <span class="swatch-label">Ань Шунь</span>
+                </button>
+                <button type="button" class="swatch-btn" data-stone="silver">
+                  <span class="swatch-sample stone-silver"></span>
+                  <span class="swatch-label">Сильвер</span>
+                </button>
+                <button type="button" class="swatch-btn" data-stone="gabbro">
+                  <span class="swatch-sample stone-gabbro"></span>
+                  <span class="swatch-label">Габбро</span>
+                </button>
+                <button type="button" class="swatch-btn" data-stone="labradorite">
+                  <span class="swatch-sample stone-labradorite"></span>
+                  <span class="swatch-label">Лабрадорит</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <span class="filter-label">Обработка поверхности</span>
+              <div class="finish-chips" id="finishFilters" role="group" aria-label="Фильтр по обработке">
+                <button type="button" class="finish-chip is-active" data-finish="all">Любая</button>
+                <button type="button" class="finish-chip" data-finish="thermo">Термообработанная</button>
+                <button type="button" class="finish-chip" data-finish="polished">Полированная</button>
+                <button type="button" class="finish-chip" data-finish="sawn">Пиленая</button>
+                <button type="button" class="finish-chip" data-finish="split">Колотая</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="catalog-grid" id="catalogGrid" aria-live="polite"></div>
+
+        <!-- Empty State -->
+        <div class="catalog-empty" id="catalogEmpty" hidden>
+          <p class="empty-title">По выбранным параметрам позиции не найдены</p>
+          <p class="empty-text">Попробуйте выбрать другую породу, тип обработки или очистить строку поиска.</p>
+          <button type="button" class="btn btn-secondary" id="emptyResetBtn">Показать весь каталог</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stone Types & Quarries Section -->
+    <section class="stones-section" id="stones">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-main">
+            <h2 class="section-title">Породы и месторождения</h2>
+            <p class="section-subtitle">
+              Физико-механические показатели и палитра пяти базовых пород, из которых формируется складская программа.
+            </p>
+          </div>
+        </div>
+
+        <div class="stones-table-wrap">
+          <table class="stones-table">
+            <thead>
+              <tr>
+                <th>Образец и порода</th>
+                <th>Оттенок</th>
+                <th>Месторождение</th>
+                <th>Плотность</th>
+                <th>Водопоглощение</th>
+                <th>Основное применение</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="stonesTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head-main">
+            <h2 class="section-title">Как мы работаем с проектом</h2>
+            <p class="section-subtitle">
+              От подбора образца породы и раскроя плит до отгрузки промаркированных паллет на строительную площадку.
+            </p>
+          </div>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step">
+            <span class="step-num">Шаг 1</span>
+            <h3 class="step-title">Подбор породы и фактуры</h3>
+            <p class="step-desc">
+              Согласовываем оттенок и обработку под условия эксплуатации: термообработка для улицы и ступеней, полировка для входных групп и интерьеров.
+            </p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">Шаг 2</span>
+            <h3 class="step-title">Расчёт объёма и подрезки</h3>
+            <p class="step-desc">
+              Рассчитываем точное количество плит с технологическим запасом 5–10% на подрезку, готовим спецификацию по типоразмерам в мм.
+            </p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">Шаг 3</span>
+            <h3 class="step-title">Фото партии и резерв</h3>
+            <p class="step-desc">
+              Отправляем реальные фотографии блоков и слэбов текущей складской партии. Закрепляем выбранный объём на складе на 5 рабочих дней.
+            </p>
+          </li>
+          <li class="process-step">
+            <span class="step-num">Шаг 4</span>
+            <h3 class="step-title">Упаковка и отгрузка</h3>
+            <p class="step-desc">
+              Плиты и ступени прокладываются мягким материалом на усиленных поддонах. Организуем доставку автотранспортом с разгрузкой манипулятором.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <span class="brand-text">Империал Гранит</span>
+        <p class="footer-note">
+          Архитектурный каталог натурального гранита. В прототипе используются процедурные образцы минеральных фактур; на рабочем сайте заменяются фотографиями складских партий.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <a href="#catalog" class="footer-link">Каталог</a>
+        <a href="#stones" class="footer-link">Породы</a>
+        <a href="#process" class="footer-link">Этапы работы</a>
+      </div>
+
+      <div class="footer-cta-col">
+        <button type="button" class="btn btn-primary" id="footerEstimateBtn">Оформить запрос расчёта</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail & Area Calculator Modal -->
+  <div class="modal-backdrop" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel modal-product">
+      <button type="button" class="modal-close" id="closeProductModal" aria-label="Закрыть карточку товара">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div class="modal-product-layout">
+        <!-- Visual Specimen Column -->
+        <div class="modal-visual-col">
+          <div class="modal-stone-frame">
+            <div class="stone-surface" id="modalStoneSurface">
+              <div class="stone-grain"></div>
+              <div class="stone-sheen"></div>
+              <div class="specimen-overlay-meta">
+                <span class="specimen-tag">Образец фактуры</span>
+                <span class="specimen-spec-badge" id="modalFinishBadge">Термообработанная</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-finish-switcher">
+            <span class="switcher-label">Переключить обработку образца</span>
+            <div class="switcher-buttons" id="modalFinishButtons"></div>
+          </div>
+
+          <p class="modal-visual-note">
+            Визуальный образец породы и фактуры. При запросе расчёта приложим фотографии фактической партии со склада.
+          </p>
+        </div>
+
+        <!-- Specs & Calculator Column -->
+        <div class="modal-info-col">
+          <div class="modal-meta-top">
+            <span class="modal-category" id="modalCategory"></span>
+            <span class="modal-status" id="modalStatus"></span>
+          </div>
+
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <div class="modal-price-row">
+            <span class="modal-price" id="modalPrice"></span>
+            <span class="modal-stock" id="modalStock"></span>
+          </div>
+
+          <dl class="specs-table" id="modalSpecs"></dl>
+
+          <div class="calculator-box">
+            <div class="calc-head">
+              <h3 class="calc-title">Расчёт по площади и запасу</h3>
+              <span class="calc-unit-note" id="calcUnitLabel">Единица расчёта: м²</span>
+            </div>
+
+            <div class="calc-inputs">
+              <div class="calc-field">
+                <label for="calcQtyInput" class="calc-label" id="calcQtyLabel">Необходимый объём, м²</label>
+                <div class="calc-input-wrap">
+                  <input type="number" id="calcQtyInput" class="calc-input" min="1" max="5000" step="1" value="50">
+                  <div class="calc-presets" id="calcPresets">
+                    <button type="button" class="preset-btn" data-qty="25">25</button>
+                    <button type="button" class="preset-btn" data-qty="50">50</button>
+                    <button type="button" class="preset-btn" data-qty="100">100</button>
+                    <button type="button" class="preset-btn" data-qty="250">250</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="calc-field">
+                <span class="calc-label">Запас на подрезку</span>
+                <div class="margin-toggle" role="group" aria-label="Запас на подрезку">
+                  <button type="button" class="margin-btn" data-margin="0">0%</button>
+                  <button type="button" class="margin-btn is-active" data-margin="5">+5%</button>
+                  <button type="button" class="margin-btn" data-margin="10">+10%</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-summary">
+              <div class="calc-summary-row">
+                <span>Итого к отгрузке (с запасом)</span>
+                <strong id="calcTotalVolume">52.5 м²</strong>
+              </div>
+              <div class="calc-summary-row">
+                <span>Ориентировочно изделий</span>
+                <strong id="calcPiecesCount">292 шт</strong>
+              </div>
+              <div class="calc-summary-row calc-summary-total">
+                <span>Ориентировочная стоимость</span>
+                <strong id="calcTotalPrice">181 125 ₽</strong>
+              </div>
+            </div>
+
+            <p class="calc-stock-alert" id="calcStockAlert" hidden></p>
+
+            <div class="calc-actions">
+              <button type="button" class="btn btn-primary btn-full" id="addToEstimateBtn">
+                Добавить к запросу расчёта
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Estimate Basket Drawer -->
+  <div class="drawer-backdrop" id="estimateDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <h2 class="drawer-title" id="drawerTitle">Запрос расчёта проекта</h2>
+          <p class="drawer-subtitle" id="drawerSubtitle">Добавьте позиции из каталога или отправьте общую заявку</p>
+        </div>
+        <button type="button" class="modal-close" id="closeEstimateDrawer" aria-label="Закрыть запрос расчёта">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="estimate-list" id="estimateList"></div>
+
+        <div class="estimate-empty" id="estimateEmpty">
+          <p class="estimate-empty-title">Список позиций пока пуст</p>
+          <p class="estimate-empty-desc">
+            Выберите нужную плиту, ступени, брусчатку или бордюр в каталоге и рассчитайте объём, либо отправьте заявку в свободной форме ниже.
+          </p>
+        </div>
+
+        <div class="estimate-total-bar" id="estimateTotalBar" hidden>
+          <span>Ориентировочно по выбранным позициям</span>
+          <strong id="estimateGrandTotal">0 ₽</strong>
+        </div>
+
+        <form class="estimate-form" id="estimateForm" novalidate>
+          <h3 class="form-title">Контакты для сметы и фото партии</h3>
+          <div class="form-field">
+            <label for="clientName" class="form-label">Имя или компания</label>
+            <input type="text" id="clientName" name="name" class="form-input" placeholder="Например, Андрей Соколов, ООО «СтройПроект»" required>
+            <span class="field-error" id="errorName" hidden>Укажите имя или название организации</span>
+          </div>
+          <div class="form-field">
+            <label for="clientPhone" class="form-label">Телефон или мессенджер</label>
+            <input type="tel" id="clientPhone" name="phone" class="form-input" placeholder="+7 (900) 000-00-00" required>
+            <span class="field-error" id="errorPhone" hidden>Укажите телефон или Telegram для связи</span>
+          </div>
+          <div class="form-field">
+            <label for="clientComment" class="form-label">Город доставки и комментарий</label>
+            <textarea id="clientComment" name="comment" class="form-textarea" rows="3" placeholder="Адрес объекта, сроки поставки или нестандартные размеры"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Отправить запрос на расчёт</button>
+        </form>
+
+        <div class="estimate-success" id="estimateSuccess" hidden>
+          <div class="success-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <h3 class="success-title">Запрос принят в расчёт</h3>
+          <p class="success-text" id="successSummary"></p>
+          <button type="button" class="btn btn-secondary" id="resetSuccessBtn">Создать новый расчёт</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

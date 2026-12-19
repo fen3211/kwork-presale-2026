@@ -1,0 +1,2028 @@
+:root {
+  --bg: #F4F2EE;
+  --surface: #FFFFFF;
+  --surface-step: #ECE9E2;
+  --ink: #1E2022;
+  --ink-secondary: #5C5E60;
+  --accent: #8C6A4A;
+  --accent-hover: #735539;
+  --border: #DDDBD4;
+  --border-strong: #C8C5BC;
+  --danger: #9B3B30;
+  --success: #39624C;
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-soft: 0 12px 32px rgba(30, 32, 34, 0.08);
+  --shadow-modal: 0 24px 64px rgba(30, 32, 34, 0.16);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  scrollbar-color: var(--border-strong) var(--bg);
+  scrollbar-width: thin;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--surface);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-secondary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+h1, h2, h3, h4, p, ul, ol, dl, dt, dd {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.svg-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 32px;
+  padding-right: 32px;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: rgba(244, 242, 238, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 72px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-mark {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.brand-text {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  padding: 8px 0;
+  transition: color 180ms var(--ease);
+}
+
+.nav-link:hover {
+  color: var(--ink);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-estimate {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background-color: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  transition: background-color 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.btn-estimate:hover {
+  background-color: var(--surface-step);
+  border-color: var(--ink);
+}
+
+.estimate-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  background-color: var(--ink);
+  color: var(--surface);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.estimate-count.has-items {
+  background-color: var(--accent);
+}
+
+.mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+}
+
+.mobile-nav-drawer {
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.mobile-nav-inner {
+  display: flex;
+  flex-direction: column;
+  padding-top: 12px;
+  padding-bottom: 16px;
+}
+
+.mobile-nav-link {
+  padding: 12px 0;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  border-bottom: 1px solid var(--border);
+}
+
+.mobile-nav-link:last-child {
+  border-bottom: none;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 24px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: background-color 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease), transform 120ms var(--ease);
+}
+
+.btn:active {
+  transform: scale(0.99);
+}
+
+.btn-primary {
+  background-color: var(--ink);
+  color: var(--surface);
+  border-color: var(--ink);
+}
+
+.btn-primary:hover {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.btn-secondary {
+  background-color: var(--surface);
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+
+.btn-secondary:hover {
+  background-color: var(--surface-step);
+  border-color: var(--ink);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  padding: 4px 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent-hover);
+  transition: color 180ms var(--ease), transform 180ms var(--ease);
+}
+
+.btn-link-arrow:hover {
+  color: var(--ink);
+}
+
+.btn-link-arrow:hover svg {
+  transform: translateX(3px);
+}
+
+.btn-link-arrow svg {
+  transition: transform 180ms var(--ease);
+}
+
+/* Hero Section */
+.hero {
+  padding-top: 56px;
+  padding-bottom: 64px;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(38px, 4.4vw, 60px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  max-width: 16ch;
+}
+
+.hero-lead {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+  max-width: 56ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 4px;
+}
+
+.hero-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  padding-top: 24px;
+  margin-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.hero-fact dt {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  margin-bottom: 4px;
+}
+
+.hero-fact dd {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+/* Hero Specimen Showcase */
+.hero-specimen-panel {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+.specimen-stage {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.specimen-stage .stone-surface {
+  height: 292px;
+}
+
+.specimen-details {
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.specimen-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.specimen-name {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.specimen-origin {
+  font-size: 13px;
+  color: var(--ink-secondary);
+  margin-top: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.specimen-switcher {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.specimen-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 4px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition: border-color 180ms var(--ease), background-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.specimen-chip:hover {
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+
+.specimen-chip.is-active {
+  background-color: var(--surface);
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+.chip-swatch {
+  width: 100%;
+  height: 24px;
+  border-radius: 2px;
+  border: 1px solid rgba(30, 32, 34, 0.14);
+}
+
+.specimen-disclaimer {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  line-height: 1.45;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+/* ======================================================
+   Procedural Granite Textures & Surface Finishes
+   ====================================================== */
+.stone-surface {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-color: #9b9c9a;
+  transition: filter 260ms var(--ease);
+}
+
+.stone-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.72;
+  mix-blend-mode: multiply;
+}
+
+.stone-sheen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition: opacity 260ms var(--ease), background 260ms var(--ease);
+}
+
+.specimen-overlay-meta {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.specimen-tag,
+.specimen-spec-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: var(--ink);
+  border: 1px solid rgba(30, 32, 34, 0.12);
+  border-radius: 2px;
+  font-size: 11px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 1. Сувлик (Light grey fine-medium granite with organic biotite/quartz grain) */
+.stone-suvlik {
+  background-color: #C7C5BF;
+  background-image:
+    radial-gradient(ellipse 68% 54% at 24% 32%, rgba(236, 234, 228, 0.55) 0%, transparent 70%),
+    radial-gradient(ellipse 58% 64% at 78% 72%, rgba(164, 162, 156, 0.42) 0%, transparent 72%),
+    linear-gradient(125deg, #D1CFC9 0%, #B8B6B0 52%, #C9C7C1 100%);
+}
+
+.stone-suvlik .stone-grain {
+  filter: url(#granite-fine);
+  background: #9B9992;
+  opacity: 0.78;
+}
+
+/* 2. Ань Шунь (Warm beige-cream granite with mineral warmth) */
+.stone-anshun {
+  background-color: #D7C6AC;
+  background-image:
+    radial-gradient(ellipse 72% 58% at 70% 24%, rgba(246, 236, 220, 0.5) 0%, transparent 70%),
+    radial-gradient(ellipse 62% 62% at 26% 74%, rgba(176, 146, 108, 0.36) 0%, transparent 72%),
+    linear-gradient(135deg, #DFD0B8 0%, #CBB89B 55%, #DACAB2 100%);
+}
+
+.stone-anshun .stone-grain {
+  filter: url(#granite-fine);
+  background: #AC9373;
+  opacity: 0.72;
+}
+
+/* 3. Сильвер (Silvery-grey coarse mica granite) */
+.stone-silver {
+  background-color: #A4A8AC;
+  background-image:
+    radial-gradient(ellipse 66% 52% at 30% 28%, rgba(234, 238, 242, 0.45) 0%, transparent 68%),
+    radial-gradient(ellipse 60% 60% at 74% 68%, rgba(92, 97, 104, 0.35) 0%, transparent 72%),
+    linear-gradient(140deg, #B4B8BC 0%, #92969B 50%, #ACB0B5 100%);
+}
+
+.stone-silver .stone-grain {
+  filter: url(#granite-coarse);
+  background: #7D8288;
+  opacity: 0.82;
+}
+
+/* 4. Габбро (Deep black gabbro-diabase with fine dark crystal grain) */
+.stone-gabbro {
+  background-color: #202225;
+  background-image:
+    radial-gradient(ellipse 64% 52% at 62% 30%, rgba(72, 76, 82, 0.32) 0%, transparent 70%),
+    linear-gradient(135deg, #27292C 0%, #17191B 58%, #232528 100%);
+}
+
+.stone-gabbro .stone-grain {
+  filter: url(#granite-fine);
+  background: #2C2F33;
+  opacity: 0.92;
+  mix-blend-mode: screen;
+}
+
+/* 5. Лабрадорит (Dark charcoal granite with organic blue labradorescence) */
+.stone-labradorite {
+  background-color: #252A30;
+  background-image:
+    radial-gradient(ellipse 52% 44% at 28% 36%, rgba(74, 118, 168, 0.28) 0%, transparent 68%),
+    radial-gradient(ellipse 46% 38% at 72% 66%, rgba(96, 142, 192, 0.22) 0%, transparent 70%),
+    linear-gradient(132deg, #2E343C 0%, #1C2025 54%, #292F36 100%);
+}
+
+.stone-labradorite .stone-grain {
+  filter: url(#granite-crystal);
+  background: #2B333D;
+  opacity: 0.9;
+  mix-blend-mode: lighten;
+}
+
+/* Surface Treatment Modifiers */
+.finish-thermo .stone-sheen {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    radial-gradient(rgba(0, 0, 0, 0.14) 1px, transparent 1px);
+  background-size: 4px 4px, 6px 6px;
+  background-position: 0 0, 2px 3px;
+  opacity: 0.9;
+}
+
+.finish-polished {
+  filter: contrast(1.12) saturate(1.08);
+}
+
+.finish-polished .stone-sheen {
+  background: linear-gradient(
+    118deg,
+    rgba(255, 255, 255, 0) 18%,
+    rgba(255, 255, 255, 0.24) 36%,
+    rgba(255, 255, 255, 0.34) 41%,
+    rgba(255, 255, 255, 0.06) 54%,
+    rgba(255, 255, 255, 0) 72%
+  );
+  opacity: 1;
+}
+
+.finish-sawn .stone-sheen {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.06) 0px,
+    rgba(255, 255, 255, 0.06) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+  opacity: 0.85;
+}
+
+.finish-split .stone-sheen {
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.14) 0%, transparent 40%, rgba(0, 0, 0, 0.22) 100%),
+    repeating-linear-gradient(
+      24deg,
+      rgba(0, 0, 0, 0.09) 0px,
+      rgba(0, 0, 0, 0.09) 2px,
+      transparent 2px,
+      transparent 10px
+    );
+  opacity: 0.95;
+}
+
+/* ======================================================
+   Sections Common
+   ====================================================== */
+.catalog-section,
+.stones-section,
+.process-section {
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+
+.stones-section {
+  background-color: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(30px, 3vw, 40px);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+}
+
+.section-subtitle {
+  margin-top: 8px;
+  font-size: 15px;
+  color: var(--ink-secondary);
+  max-width: 64ch;
+}
+
+.catalog-counter-wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.catalog-counter {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-reset {
+  background: none;
+  border: none;
+  padding: 4px 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.btn-reset:hover {
+  color: var(--ink);
+}
+
+/* Filters Panel */
+.filters-panel {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.filter-row-categories {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.category-tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cat-tab {
+  padding: 8px 16px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition: background-color 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.cat-tab:hover {
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+
+.cat-tab.is-active {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--surface);
+}
+
+.search-box {
+  position: relative;
+  flex: 1 1 280px;
+  max-width: 380px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ink-secondary);
+  pointer-events: none;
+}
+
+.search-input {
+  width: 100%;
+  height: 40px;
+  padding: 8px 12px 8px 36px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  color: var(--ink);
+  transition: border-color 180ms var(--ease), background-color 180ms var(--ease);
+}
+
+.search-input::placeholder {
+  color: var(--ink-secondary);
+}
+
+.search-input:focus {
+  outline: none;
+  background-color: var(--surface);
+  border-color: var(--accent);
+}
+
+.filter-row-attributes {
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.stone-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.swatch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px 6px 6px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition: border-color 180ms var(--ease), background-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.swatch-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+
+.swatch-btn.is-active {
+  background-color: var(--surface);
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+.swatch-sample {
+  width: 20px;
+  height: 20px;
+  border-radius: 2px;
+  border: 1px solid rgba(30, 32, 34, 0.16);
+  flex-shrink: 0;
+}
+
+.swatch-all {
+  background: conic-gradient(#C4C2BC 0deg 72deg, #D7C6AC 72deg 144deg, #A4A8AC 144deg 216deg, #202225 216deg 288deg, #2B3036 288deg 360deg);
+}
+
+.finish-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.finish-chip {
+  padding: 7px 12px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition: border-color 180ms var(--ease), background-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.finish-chip:hover {
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+
+.finish-chip.is-active {
+  background-color: var(--surface);
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+/* Catalog Grid */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 200ms var(--ease), box-shadow 200ms var(--ease);
+}
+
+.product-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-soft);
+}
+
+.card-visual {
+  position: relative;
+  cursor: pointer;
+}
+
+.card-visual .stone-surface {
+  height: 196px;
+  border-bottom: 1px solid var(--border);
+}
+
+.card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  padding: 4px 10px;
+  border-radius: 2px;
+  font-size: 12px;
+  font-weight: 500;
+  background-color: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+}
+
+.card-badge.is-promo {
+  background-color: var(--accent);
+  color: var(--surface);
+  border-color: var(--accent);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+  gap: 16px;
+}
+
+.card-meta {
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+.card-title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ink);
+  margin-top: 4px;
+  cursor: pointer;
+}
+
+.card-title:hover {
+  color: var(--accent-hover);
+}
+
+.card-specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  font-variant-numeric: tabular-nums;
+}
+
+.card-spec-item dt {
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.card-spec-item dd {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+  margin-top: 2px;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.card-price-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-price {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.card-price-unit {
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.card-action-btn {
+  padding: 9px 14px;
+  min-height: 40px;
+  background-color: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+  transition: background-color 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.card-action-btn:hover {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--surface);
+}
+
+/* Empty Catalog State */
+.catalog-empty {
+  text-align: center;
+  padding: 56px 24px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.empty-title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.empty-text {
+  margin-top: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: var(--ink-secondary);
+}
+
+/* Stones Table Section */
+.stones-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.stones-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.stones-table th,
+.stones-table td {
+  padding: 16px 16px 16px 0;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.stones-table th {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  border-bottom-color: var(--border-strong);
+}
+
+.stones-table td:last-child,
+.stones-table th:last-child {
+  padding-right: 0;
+  text-align: right;
+}
+
+.stone-cell-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stone-cell-swatch {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(30, 32, 34, 0.16);
+  flex-shrink: 0;
+}
+
+.stone-cell-name {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.btn-table-filter {
+  padding: 7px 12px;
+  background-color: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  transition: background-color 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.btn-table-filter:hover {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--surface);
+}
+
+/* Process Section */
+.process-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.process-step {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.step-num {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-hover);
+  font-variant-numeric: tabular-nums;
+}
+
+.step-title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.step-desc {
+  font-size: 14px;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--ink);
+  color: var(--surface);
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) auto auto;
+  gap: 40px;
+  align-items: center;
+}
+
+.footer-note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #B7B9BC;
+  max-width: 58ch;
+  line-height: 1.55;
+}
+
+.footer-links-col {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-link {
+  font-size: 14px;
+  color: #E4E2DD;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--surface);
+  text-decoration: underline;
+}
+
+.footer-cta-col .btn-primary {
+  background-color: var(--surface);
+  color: var(--ink);
+  border-color: var(--surface);
+}
+
+.footer-cta-col .btn-primary:hover {
+  background-color: var(--accent);
+  color: var(--surface);
+  border-color: var(--accent);
+}
+
+/* ======================================================
+   Product Detail Modal & Area Calculator
+   ====================================================== */
+.modal-backdrop,
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background-color: rgba(30, 32, 34, 0.56);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.modal-backdrop[hidden],
+.drawer-backdrop[hidden] {
+  display: none;
+}
+
+.modal-panel {
+  position: relative;
+  width: 100%;
+  max-width: 980px;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-modal);
+  padding: 32px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 5;
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  transition: background-color 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.modal-close:hover {
+  background-color: var(--surface-step);
+  border-color: var(--ink);
+}
+
+.modal-product-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+.modal-visual-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modal-stone-frame {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.modal-stone-frame .stone-surface {
+  height: 312px;
+}
+
+.modal-finish-switcher {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.switcher-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.switcher-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.switcher-btn {
+  padding: 8px 12px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition: border-color 180ms var(--ease), background-color 180ms var(--ease), color 180ms var(--ease);
+}
+
+.switcher-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+
+.switcher-btn.is-active {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--surface);
+}
+
+.modal-visual-note {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  line-height: 1.45;
+}
+
+.modal-info-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-right: 16px;
+}
+
+.modal-meta-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.modal-category {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.modal-status {
+  padding: 3px 8px;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 2px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.modal-status.is-promo {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: var(--surface);
+}
+
+.modal-title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.modal-price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-price {
+  font-size: 22px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.modal-stock {
+  font-size: 13px;
+  color: var(--ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.specs-table {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 20px;
+  font-variant-numeric: tabular-nums;
+}
+
+.spec-row {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.spec-row dt {
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.spec-row dd {
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+/* Calculator Box */
+.calculator-box {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.calc-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.calc-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.calc-unit-note {
+  font-size: 12px;
+  color: var(--ink-secondary);
+}
+
+.calc-inputs {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 16px;
+}
+
+.calc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.calc-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.calc-input-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.calc-input {
+  width: 100%;
+  height: 40px;
+  padding: 8px 12px;
+  background-color: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.calc-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.calc-presets {
+  display: flex;
+  gap: 6px;
+}
+
+.preset-btn {
+  flex: 1;
+  padding: 4px 6px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-secondary);
+  transition: border-color 150ms var(--ease), color 150ms var(--ease);
+}
+
+.preset-btn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.margin-toggle {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.margin-btn {
+  height: 40px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-secondary);
+  transition: background-color 80ms var(--ease), border-color 80ms var(--ease), color 80ms var(--ease);
+}
+
+.margin-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+
+.margin-btn.is-active {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--surface);
+}
+
+.calc-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-variant-numeric: tabular-nums;
+}
+
+.calc-summary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+.calc-summary-row strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.calc-summary-total {
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.calc-summary-total strong {
+  font-size: 18px;
+  color: var(--accent-hover);
+}
+
+.calc-stock-alert {
+  font-size: 12px;
+  color: var(--accent-hover);
+  background-color: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  line-height: 1.45;
+}
+
+/* ======================================================
+   Estimate Basket Drawer
+   ====================================================== */
+.drawer-backdrop {
+  justify-content: flex-end;
+  padding: 0;
+}
+
+.drawer-panel {
+  width: 100%;
+  max-width: 480px;
+  height: 100vh;
+  background-color: var(--surface);
+  border-left: 1px solid var(--border);
+  box-shadow: var(--shadow-modal);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.drawer-header {
+  position: relative;
+  padding: 24px 56px 20px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.drawer-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.drawer-subtitle {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+.drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.estimate-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.estimate-item {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: start;
+  padding: 12px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.estimate-item-swatch {
+  width: 44px;
+  height: 44px;
+  border-radius: 2px;
+  border: 1px solid rgba(30, 32, 34, 0.14);
+}
+
+.estimate-item-title {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.estimate-item-meta {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  margin-top: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.estimate-item-cost {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.estimate-remove-btn {
+  background: none;
+  border: none;
+  padding: 4px;
+  color: var(--ink-secondary);
+  transition: color 150ms var(--ease);
+}
+
+.estimate-remove-btn:hover {
+  color: var(--danger);
+}
+
+.estimate-empty {
+  padding: 20px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.estimate-empty-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.estimate-empty-desc {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+.estimate-total-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  background-color: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-variant-numeric: tabular-nums;
+}
+
+.estimate-total-bar span {
+  font-size: 13px;
+  color: var(--ink-secondary);
+}
+
+.estimate-total-bar strong {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.estimate-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.form-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  background-color: var(--bg);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  background-color: var(--surface);
+  border-color: var(--accent);
+}
+
+.form-input.is-invalid {
+  border-color: var(--danger);
+}
+
+.field-error {
+  font-size: 12px;
+  color: var(--danger);
+}
+
+.estimate-success {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 24px;
+  background-color: var(--bg);
+  border: 1px solid var(--success);
+  border-radius: var(--radius-sm);
+}
+
+.success-icon {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--success);
+  color: var(--surface);
+  border-radius: var(--radius-sm);
+}
+
+.success-title {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.success-text {
+  font-size: 14px;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 100;
+  padding: 12px 18px;
+  background-color: var(--ink);
+  color: var(--surface);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: var(--shadow-soft);
+}
+
+/* ======================================================
+   Responsive Breakpoints
+   ====================================================== */
+@media (max-width: 1080px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .modal-product-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-info-col {
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .main-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .hero {
+    padding-top: 32px;
+    padding-bottom: 40px;
+  }
+
+  .hero-facts {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .specimen-stage .stone-surface {
+    height: 220px;
+  }
+
+  .specimen-switcher {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .catalog-section,
+  .stones-section,
+  .process-section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .section-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .search-box {
+    max-width: 100%;
+    flex-basis: 100%;
+  }
+
+  .catalog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .modal-backdrop {
+    padding: 12px;
+  }
+
+  .modal-panel {
+    padding: 20px;
+    max-height: calc(100vh - 24px);
+  }
+
+  .modal-stone-frame .stone-surface {
+    height: 220px;
+  }
+
+  .calc-inputs {
+    grid-template-columns: 1fr;
+  }
+
+  /* Make stones comparison table readable cards on 390px without horizontal scroll */
+  .stones-table thead {
+    display: none;
+  }
+
+  .stones-table,
+  .stones-table tbody,
+  .stones-table tr,
+  .stones-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .stones-table tr {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border-strong);
+  }
+
+  .stones-table td {
+    padding: 6px 0;
+    border-bottom: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    text-align: right;
+  }
+
+  .stones-table td::before {
+    content: attr(data-label);
+    font-size: 12px;
+    color: var(--ink-secondary);
+    text-align: left;
+  }
+
+  .stones-table td:first-child,
+  .stones-table td:last-child {
+    display: block;
+    text-align: left;
+  }
+
+  .stones-table td:first-child::before,
+  .stones-table td:last-child::before {
+    display: none;
+  }
+
+  .stones-table td:last-child {
+    margin-top: 8px;
+  }
+
+  .btn-table-filter {
+    width: 100%;
+  }
+}
+
+@media (max-width: 440px) {
+  .btn-estimate span:first-of-type {
+    display: none;
+  }
+
+  .specimen-switcher {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

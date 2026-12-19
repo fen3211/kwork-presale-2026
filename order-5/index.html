@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Пластиковые смотровые ямы в гараж — подбор по производителю и размерам | plastik-da.ru</title>
+  <meta name="description" content="Интерактивный подбор герметичных пластиковых смотровых ям трёх производителей для гаража: сравнение размеров, толщины стенки, опций и стоимости с монтажом.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="plastik-da.ru — смотровые ямы в гараж">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="2.5" y="4.5" width="19" height="15" rx="2" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M5.5 8.5H18.5V15.5H5.5V8.5Z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M9.5 8.5V15.5M14.5 8.5V15.5" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">plastik-da.ru</span>
+          <span class="brand-sub">смотровые ямы</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Навигация по странице">
+        <a href="#configurator">Конфигуратор</a>
+        <a href="#catalog-table">Сравнение брендов</a>
+        <a href="#installation">Монтаж</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+78002004812" class="header-phone">8 800 200-48-12</a>
+        <button type="button" class="btn btn-secondary btn-sm" data-open-modal="consultation">Вызвать замерщика</button>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Открыть меню">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#configurator" class="mobile-nav-link">Конфигуратор</a>
+        <a href="#catalog-table" class="mobile-nav-link">Сравнение брендов</a>
+        <a href="#installation" class="mobile-nav-link">Монтаж</a>
+        <a href="#faq" class="mobile-nav-link">Вопросы</a>
+        <div class="mobile-drawer-footer">
+          <a href="tel:+78002004812" class="header-phone">8 800 200-48-12</a>
+          <button type="button" class="btn btn-primary btn-block" data-open-modal="consultation">Вызвать замерщика</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-section" id="configurator">
+      <div class="container">
+        <div class="hero-intro">
+          <h1>Пластиковые смотровые ямы от трёх заводов с подбором под гараж</h1>
+          <p class="hero-lead">Сравните три технологии изготовления и свои линейки размеров на одном чертеже. Соберите комплектацию с нужной толщиной стенки и сразу узнайте смету с монтажом.</p>
+        </div>
+
+        <div class="configurator-shell">
+          <div class="blueprint-panel">
+            <div class="blueprint-toolbar">
+              <div class="blueprint-identity">
+                <span class="spec-code" id="bpSku">EVO-3500-PP8</span>
+                <span class="spec-divider" aria-hidden="true"></span>
+                <span class="spec-material" id="bpMaterial">Листовой полипропилен 8 мм</span>
+              </div>
+
+              <div class="view-switcher" role="tablist" aria-label="Режим чертежа">
+                <button type="button" class="view-tab is-active" role="tab" aria-selected="true" data-view="iso">Изометрия</button>
+                <button type="button" class="view-tab" role="tab" aria-selected="false" data-view="section">Разрез</button>
+              </div>
+            </div>
+
+            <div class="blueprint-canvas-wrap">
+              <svg id="pitBlueprint" class="blueprint-svg" viewBox="0 0 680 430" role="img" aria-labelledby="bpTitle bpDesc">
+                <title id="bpTitle">Чертёж смотровой ямы</title>
+                <desc id="bpDesc">Динамический чертёж смотровой ямы с размерами и выбранными опциями</desc>
+                <defs>
+                  <pattern id="draftGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E5E9F0" stroke-width="0.75"/>
+                  </pattern>
+                  <pattern id="draftGridMajor" width="96" height="96" patternUnits="userSpaceOnUse">
+                    <rect width="96" height="96" fill="url(#draftGrid)"/>
+                    <path d="M 96 0 L 0 0 0 96" fill="none" stroke="#D3D9E2" stroke-width="1"/>
+                  </pattern>
+                  <marker id="dimArrowStart" viewBox="0 0 8 8" refX="1" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M 7 1 L 1 4 L 7 7" fill="none" stroke="#161B22" stroke-width="1.2"/>
+                  </marker>
+                  <marker id="dimArrowEnd" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+                    <path d="M 1 1 L 7 4 L 1 7" fill="none" stroke="#161B22" stroke-width="1.2"/>
+                  </marker>
+                </defs>
+                <rect x="0" y="0" width="680" height="430" fill="url(#draftGridMajor)"/>
+                <g id="blueprintLayer"></g>
+              </svg>
+
+              <div class="blueprint-legend" id="bpLegend" aria-live="polite">
+                <span class="legend-item">
+                  <span class="legend-swatch" id="bpSwatch"></span>
+                  <span id="bpColorName">Графитовый полипропилен</span>
+                </span>
+                <span class="legend-item" id="bpActiveOptionsBadge">Опции не выбраны</span>
+              </div>
+            </div>
+
+            <div class="telemetry-strip">
+              <div class="telemetry-cell">
+                <span class="telemetry-label">Габариты (Д×Ш×Г)</span>
+                <span class="telemetry-value" id="statDims">3500 × 1000 × 1600 мм</span>
+              </div>
+              <div class="telemetry-cell">
+                <span class="telemetry-label">Внутренний объём</span>
+                <span class="telemetry-value" id="statVolume">5,60 м³</span>
+              </div>
+              <div class="telemetry-cell">
+                <span class="telemetry-label">Расчётная масса</span>
+                <span class="telemetry-value" id="statWeight">185 кг</span>
+              </div>
+              <div class="telemetry-cell">
+                <span class="telemetry-label">Стенка / рёбра</span>
+                <span class="telemetry-value" id="statWall">8 мм · 4 контура</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="controls-panel" aria-label="Параметры конфигурации">
+            <div class="control-block">
+              <div class="control-header">
+                <span class="control-title">1. Производитель</span>
+                <span class="control-note">Свой размерный ряд у каждого</span>
+              </div>
+              <div class="brand-tabs" id="brandSelector" role="radiogroup" aria-label="Выбор производителя"></div>
+              <p class="brand-summary" id="brandSummary"></p>
+            </div>
+
+            <div class="control-block">
+              <div class="control-header">
+                <span class="control-title">2. Модель и размер (мм)</span>
+                <span class="control-note" id="modelsCountNote">5 типоразмеров</span>
+              </div>
+              <div class="size-chips" id="sizeSelector" role="radiogroup" aria-label="Выбор размера ямы"></div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-header">
+                <span class="control-title">3. Оснащение на чертеже</span>
+              </div>
+              <div class="options-grid" id="optionsSelector"></div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-header">
+                <span class="control-title">4. Вариант поставки</span>
+              </div>
+              <div class="delivery-toggle" role="radiogroup" aria-label="Вариант поставки">
+                <button type="button" class="toggle-btn is-active" data-delivery="pit" aria-checked="true" role="radio">Только яма</button>
+                <button type="button" class="toggle-btn" data-delivery="turnkey" aria-checked="false" role="radio">Яма + монтаж под ключ</button>
+              </div>
+              <p class="delivery-hint" id="deliveryHint">Отгрузка со склада с паспортом изделия и схемой засыпки для самостоятельного монтажа.</p>
+            </div>
+
+            <div class="checkout-bar">
+              <div class="price-summary">
+                <span class="price-caption" id="priceCaption">Итого за изделие и опции</span>
+                <div class="price-row">
+                  <span class="price-value" id="totalPrice">68 400 ₽</span>
+                  <span class="price-breakdown" id="priceBreakdown">База 62 000 + опции 6 400</span>
+                </div>
+              </div>
+              <button type="button" class="btn btn-primary btn-lg btn-block" id="openOrderModal">Получить расчёт с доставкой</button>
+              <p class="demo-disclaimer">Демо-линейка для прототипа: в боевой версии подставим реальных 3 поставщиков, фото и прайс из каталога plastik-da.ru.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="brands-overview-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Три производителя в одном каталоге</h2>
+          <p class="section-desc">Разные технологии производства закрывают разные грунтовые условия и бюджеты, от сухого гаража до участков с высоким УГВ.</p>
+        </div>
+
+        <div class="brands-grid" id="brandsOverviewGrid"></div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalog-table">
+      <div class="container">
+        <div class="section-head section-head-inline">
+          <div>
+            <h2>Сводная таблица размеров всех 3 производителей</h2>
+            <p class="section-desc">Отфильтруйте модели по бренду или длине гаража и передайте подходящий типоразмер в чертёж одним кликом.</p>
+          </div>
+          <div class="table-count" id="tableCountBadge">Показано 12 из 12 моделей</div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-group">
+            <span class="filter-label">Производитель</span>
+            <div class="filter-pills" id="tableBrandFilter" role="group" aria-label="Фильтр по производителю">
+              <button type="button" class="filter-pill is-active" data-brand-filter="all">Все бренды</button>
+              <button type="button" class="filter-pill" data-brand-filter="evo">Evo-Plastik</button>
+              <button type="button" class="filter-pill" data-brand-filter="tingard">Тингард</button>
+              <button type="button" class="filter-pill" data-brand-filter="bars">Барс-Пласт</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">Длина гаража</span>
+            <div class="filter-pills" id="tableLengthFilter" role="group" aria-label="Фильтр по длине гаража">
+              <button type="button" class="filter-pill is-active" data-length-filter="all">Любая</button>
+              <button type="button" class="filter-pill" data-length-filter="short">до 4 м</button>
+              <button type="button" class="filter-pill" data-length-filter="medium">4–5 м</button>
+              <button type="button" class="filter-pill" data-length-filter="long">от 5 м</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="specs-table">
+            <thead>
+              <tr>
+                <th>Производитель и модель</th>
+                <th>Д × Ш × Г, мм</th>
+                <th>Стенка</th>
+                <th>Гараж</th>
+                <th>Масса</th>
+                <th>Цена ямы</th>
+                <th>С монтажом</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="catalogTableBody"></tbody>
+          </table>
+          <div class="table-empty" id="tableEmptyState" hidden>
+            <p>По выбранному сочетанию бренда и длины гаража моделей не найдено.</p>
+            <button type="button" class="btn btn-secondary btn-sm" id="resetFiltersBtn">Сбросить фильтры</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="install-section" id="installation">
+      <div class="container">
+        <div class="section-head">
+          <h2>Как проходит установка в готовом или строящемся гараже</h2>
+          <p class="section-desc">Пластиковый кессон не пропускает воду и не требует дорогой опалубки. Монтаж занимает 1–2 рабочих дня при соблюдении якорной пригрузки.</p>
+        </div>
+
+        <div class="install-layout">
+          <div class="install-diagram-card">
+            <div class="diagram-header">
+              <span>Схема якорения и обратной засыпки ЦПС</span>
+              <span class="mono-tag">ГОСТ / ТУ монтаж</span>
+            </div>
+            <svg viewBox="0 0 540 340" class="install-svg" role="img" aria-label="Схема монтажа пластиковой смотровой ямы в грунт с бетонной плитой и уровнем грунтовых вод">
+              <defs>
+                <pattern id="soilHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                  <line x1="0" y1="0" x2="0" y2="12" stroke="#D3D9E2" stroke-width="1"/>
+                </pattern>
+                <pattern id="concreteHatch" width="10" height="10" patternUnits="userSpaceOnUse">
+                  <circle cx="3" cy="3" r="0.9" fill="#9AA5B4"/>
+                  <polygon points="7,8 9,5 9,9" fill="#9AA5B4"/>
+                </pattern>
+              </defs>
+
+              <!-- Грунт по бокам -->
+              <rect x="20" y="68" width="500" height="252" fill="#F1F3F6"/>
+              <rect x="20" y="68" width="500" height="252" fill="url(#soilHatch)"/>
+
+              <!-- Уровень грунтовых вод -->
+              <rect x="20" y="182" width="500" height="138" fill="#1D4ED8" fill-opacity="0.06"/>
+              <line x1="20" y1="182" x2="520" y2="182" stroke="#1D4ED8" stroke-width="1.25" stroke-dasharray="6 4"/>
+              <text x="32" y="174" font-family="JetBrains Mono, monospace" font-size="11" fill="#1D4ED8">УГВ (уровень грунтовых вод)</text>
+
+              <!-- Бетонная плита основания -->
+              <rect x="112" y="268" width="316" height="32" fill="#DCE2EA" stroke="#8592A3" stroke-width="1.2"/>
+              <rect x="112" y="268" width="316" height="32" fill="url(#concreteHatch)"/>
+              <text x="270" y="288" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#161B22">Армированная плита 150–200 мм</text>
+
+              <!-- Обратная засыпка ЦПС -->
+              <rect x="122" y="76" width="36" height="192" fill="#E8ECF2" stroke="#B6C0CE" stroke-width="1"/>
+              <rect x="382" y="76" width="36" height="192" fill="#E8ECF2" stroke="#B6C0CE" stroke-width="1"/>
+              <text x="140" y="142" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#4E5866" transform="rotate(-90 140 142)">Засыпка ЦПС М150</text>
+              <text x="400" y="142" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#4E5866" transform="rotate(-90 400 142)">Засыпка ЦПС М150</text>
+
+              <!-- Стяжка пола гаража -->
+              <rect x="20" y="54" width="138" height="22" fill="#D5DCE5" stroke="#8592A3" stroke-width="1.2"/>
+              <rect x="382" y="54" width="138" height="22" fill="#D5DCE5" stroke="#8592A3" stroke-width="1.2"/>
+              <text x="84" y="45" text-anchor="middle" font-family="Golos Text, sans-serif" font-size="11" fill="#4E5866">Пол гаража 0.000</text>
+
+              <!-- Анкерные петли -->
+              <path d="M158 260 L140 268 L158 268 Z" fill="#161B22"/>
+              <path d="M382 260 L400 268 L382 268 Z" fill="#161B22"/>
+
+              <!-- Корпус смотровой ямы -->
+              <path d="M148 54 H168 V256 H372 V54 H392 V70 H384 V268 H156 V70 H148 Z" fill="#272D36"/>
+              <rect x="168" y="62" width="204" height="194" fill="#FFFFFF"/>
+
+              <!-- Рёбра на стенках -->
+              <rect x="150" y="106" width="8" height="12" fill="#161B22"/>
+              <rect x="150" y="156" width="8" height="12" fill="#161B22"/>
+              <rect x="150" y="206" width="8" height="12" fill="#161B22"/>
+              <rect x="382" y="106" width="8" height="12" fill="#161B22"/>
+              <rect x="382" y="156" width="8" height="12" fill="#161B22"/>
+              <rect x="382" y="206" width="8" height="12" fill="#161B22"/>
+
+              <!-- Выноски -->
+              <line x1="270" y1="62" x2="270" y2="256" stroke="#D3D9E2" stroke-dasharray="4 4"/>
+              <text x="270" y="148" text-anchor="middle" font-family="Golos Text, sans-serif" font-size="13" font-weight="600" fill="#161B22">Сухая герметичная чаша</text>
+              <text x="270" y="168" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#4E5866">без швов и капиллярной сырости</text>
+
+              <line x1="382" y1="264" x2="452" y2="238" stroke="#161B22" stroke-width="1"/>
+              <circle cx="382" cy="264" r="2.5" fill="#161B22"/>
+              <text x="456" y="236" font-family="Golos Text, sans-serif" font-size="11" fill="#161B22">Якорение к плите</text>
+              <text x="456" y="250" font-family="JetBrains Mono, monospace" font-size="10" fill="#4E5866">от всплытия при УГВ</text>
+            </svg>
+          </div>
+
+          <ol class="install-steps">
+            <li class="install-step">
+              <span class="step-num">01</span>
+              <div class="step-body">
+                <h3>Подготовка котлована и плиты</h3>
+                <p>Выбираем грунт с запасом 250–300 мм на сторону, укладываем геотекстиль, песчаную подушку и заливаем армированную плиту основания толщиной 150–200 мм.</p>
+              </div>
+            </li>
+            <li class="install-step">
+              <span class="step-num">02</span>
+              <div class="step-body">
+                <h3>Опускание и якорение чаши</h3>
+                <p>Устанавливаем яму по уровню в горизонтальной плоскости. При высоком уровне грунтовых вод фиксируем нижний фланец стропами или анкерами к бетонному основанию.</p>
+              </div>
+            </li>
+            <li class="install-step">
+              <span class="step-num">03</span>
+              <div class="step-body">
+                <h3>Послойная засыпка пескобетоном</h3>
+                <p>Одновременно с наполнением распорных брусов внутри обсыпаем стенки сухой смесью цемента и песка слоями по 250 мм с проливкой и трамбовкой.</p>
+              </div>
+            </li>
+            <li class="install-step">
+              <span class="step-num">04</span>
+              <div class="step-body">
+                <h3>Стыковка с полом и сдача</h3>
+                <p>Подливаем чистовую стяжку до отбортовки ямы, подключаем влагозащищённый свет IP65 и проверяем герметичность сварных или ротоформованных швов.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <h2>Частые вопросы перед заказом</h2>
+          <p class="section-desc">Короткие инженерные ответы по грунтовым водам, выбору толщины стенки и доставке по России.</p>
+        </div>
+
+        <div class="faq-list" id="faqAccordion">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Не выдавит ли пластиковую яму грунтовыми водами весной?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M4.5 6.75L9 11.25L13.5 6.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <p>Нет, при соблюдении технологии монтажа: бетонная плита снизу, якорение к плите и обратная засыпка смесью ЦПС М150 создают монолитный внешний пояс. Он компенсирует давление грунта и подъёмную силу воды.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Какого производителя выбрать: листовой полипропилен или ротоформованный ПЭ?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M4.5 6.75L9 11.25L13.5 6.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Если нужен точный размер под готовый проём в плите или дополнительные полки с нишами под заказ, лучше подходит экструзионный полипропилен (Evo-Plastik, Барс-Пласт). Если гараж стоит в низине с высоким УГВ, предпочтительнее бесшовная ротоформованная чаша с толщиной 12 мм (Тингард).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Можно ли смонтировать яму внутри уже построенного гаража с крышей?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M4.5 6.75L9 11.25L13.5 6.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Да, чаша весом 160–290 кг заносится через стандартные ворота 2500×2000 мм вручную или по направляющим. Котлован при этом разрабатывается вручную с вывозом грунта.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Как организована доставка и какие документы идут с ямой?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M4.5 6.75L9 11.25L13.5 6.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>Доставляем собственным транспортом по ЦФО или попутной машиной по РФ. Вместе с изделием передаём технический паспорт, гарантийный талон и подробную инструкцию по устройству плиты и засыпки.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="order-form">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-copy">
+            <h2>Подбор и точный расчёт доставки под ваш гараж</h2>
+            <p>Оставьте параметры гаража или выберите модель в конфигураторе выше. Инженер проверит запас по длине, просчитает доставку до участка и подготовит смету в течение 20 минут.</p>
+            <ul class="cta-points">
+              <li>Подбор по размеру ворот, длине авто и типу грунта</li>
+              <li>Сравнение наличия по всем 3 заводам в одном счёте</li>
+              <li>Фиксированная стоимость монтажа до выезда бригады</li>
+            </ul>
+          </div>
+
+          <form class="inline-order-form" id="footerOrderForm" novalidate>
+            <div class="form-selected-badge" id="footerConfigBadge">
+              Выбрано в конфигураторе: <strong id="footerSelectedSummary">Evo-Plastik 3500×1000×1600 мм · 68 400 ₽</strong>
+            </div>
+
+            <div class="form-field">
+              <label for="footerName">Имя</label>
+              <input type="text" id="footerName" name="name" placeholder="Алексей" required>
+            </div>
+
+            <div class="form-field">
+              <label for="footerPhone">Телефон</label>
+              <input type="tel" id="footerPhone" name="phone" placeholder="+7 (999) 000-00-00" required>
+            </div>
+
+            <div class="form-field">
+              <label for="footerCity">Город или район доставки</label>
+              <input type="text" id="footerCity" name="city" placeholder="Москва, Подольск или ТК по РФ">
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block">Отправить заявку на расчёт</button>
+            <div class="form-feedback" id="footerFormFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">plastik-da.ru</span>
+        <span class="footer-note">Смотровые ямы, погреба и инженерные ёмкости от 3 заводов-производителей</span>
+      </div>
+      <div class="footer-meta">
+        <span>Демонстрационный прототип конфигуратора</span>
+        <a href="#top">Наверх</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="orderModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle">Расчёт с доставкой</h2>
+          <p class="modal-subtitle" id="modalSubtitle">Уточним наличие на заводе и стоимость рейса до участка</p>
+        </div>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Закрыть окно">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-spec-box" id="modalSpecBox">
+        <div class="modal-spec-row">
+          <span>Конфигурация</span>
+          <strong id="modalSpecBrandModel">Evo-Plastik · 3500×1000×1600 мм</strong>
+        </div>
+        <div class="modal-spec-row">
+          <span>Оснащение</span>
+          <span id="modalSpecOptions">Базовая комплектация</span>
+        </div>
+        <div class="modal-spec-row">
+          <span>Поставка</span>
+          <span id="modalSpecDelivery">Только яма</span>
+        </div>
+        <div class="modal-spec-row modal-spec-total">
+          <span>Ориентир цены</span>
+          <strong id="modalSpecPrice">62 000 ₽</strong>
+        </div>
+      </div>
+
+      <form class="modal-form" id="modalOrderForm" novalidate>
+        <div class="form-field">
+          <label for="modalName">Ваше имя</label>
+          <input type="text" id="modalName" name="name" placeholder="Алексей" required>
+        </div>
+
+        <div class="form-field">
+          <label for="modalPhone">Телефон для связи</label>
+          <input type="tel" id="modalPhone" name="phone" placeholder="+7 (999) 000-00-00" required>
+        </div>
+
+        <div class="form-field">
+          <label for="modalCity">Населённый пункт и комментарий</label>
+          <input type="text" id="modalCity" name="city" placeholder="Например: Балашиха, высокий УГВ">
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Подтвердить заявку</button>
+        <div class="form-feedback" id="modalFormFeedback" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
